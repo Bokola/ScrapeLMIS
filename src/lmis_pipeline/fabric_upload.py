@@ -170,7 +170,14 @@ def get_credential(cfg: Config, allow_prompt: bool | None = None):
 def _service(cfg: Config):
     from azure.storage.filedatalake import DataLakeServiceClient
 
-    return DataLakeServiceClient(cfg.get("fabric.account_url"), credential=get_credential(cfg))
+    # connection_timeout is also the socket timeout while a request body is
+    # being sent; the SDK default (20 s) is too short for a slow link
+    return DataLakeServiceClient(
+        cfg.get("fabric.account_url"),
+        credential=get_credential(cfg),
+        connection_timeout=int(cfg.get("fabric.timeout_s", 120)),
+        read_timeout=int(cfg.get("fabric.timeout_s", 120)),
+    )
 
 
 def _ensure_dir(file_system, path: str) -> None:
@@ -196,6 +203,9 @@ def upload_files(cfg: Config, items: list[UploadItem], force: bool = False) -> l
     max_shrink = cfg.get("fabric.max_shrink_pct")
     keep_previous = bool(cfg.get("fabric.keep_previous", False))
     stamp = datetime.now().strftime("%Y%m%dT%H%M%S")
+    # send each file in small pieces, each its own request, instead of the
+    # SDK's 100 MB default that sends a whole file in one request
+    chunk = int(float(cfg.get("fabric.chunk_mb", 4)) * 1024 * 1024)
 
     try:
         file_system = _service(cfg).get_file_system_client(workspace)
@@ -232,14 +242,14 @@ def upload_files(cfg: Config, items: list[UploadItem], force: bool = False) -> l
                      item.dest_dir, item.remote_name)
             if remote_size is None or not keep_previous:
                 with open(item.local_path, "rb") as f:
-                    existing.upload_data(f, overwrite=True)
+                    existing.upload_data(f, overwrite=True, chunk_size=chunk, max_concurrency=1)
             else:
                 # upload beside it first, so the file in fabric is only
                 # replaced once the new one is complete
                 _ensure_dir(file_system, f"{folder}/_uploading")
                 staged = file_system.get_file_client(f"{folder}/_uploading/{item.remote_name}")
                 with open(item.local_path, "rb") as f:
-                    staged.upload_data(f, overwrite=True)
+                    staged.upload_data(f, overwrite=True, chunk_size=chunk, max_concurrency=1)
                 retired_dir = f"{folder}/retired/upload_{stamp}"
                 _ensure_dir(file_system, retired_dir)
                 existing.rename_file(f"{workspace}/{retired_dir}/{item.remote_name}")
