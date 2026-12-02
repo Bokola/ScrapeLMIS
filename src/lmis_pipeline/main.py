@@ -18,6 +18,7 @@ import pandas as pd
 from .config import Config, ConfigError
 from .duplicates import DuplicateConflictError
 from .extract import read_downloaded_file, upsert_to_excel_and_csv
+from .fabric_upload import add_upload_arguments, upload_outputs
 from .landing import stage_raw_download
 from .logger import enable_file_logging, get_logger
 from .periods import (
@@ -498,6 +499,7 @@ def main() -> int:
             "match_product_category() for how, and its accuracy caveats."
         ),
     )
+    add_upload_arguments(parser)
     args = parser.parse_args()
 
     try:
@@ -538,7 +540,9 @@ def main() -> int:
     if cfg.get("output.write_xlsx", True):
         print(f"Master workbook: {xlsx_path}")
     print(f"Master CSV: {csv_path}")
-    return 0
+    # only the csv goes to fabric, the notebooks read it; the xlsx would
+    # land on LMIS_MZ.xlsx, a file the notebook manages itself
+    return upload_outputs(cfg, [Path(csv_path)], args.no_upload, args.force_upload)
 
 
 if __name__ == "__main__":

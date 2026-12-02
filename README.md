@@ -57,9 +57,15 @@ cp .env.example .env
 uv run python -m lmis_pipeline.main
 uv run python -m lmis_pipeline.malawi_main
 uv run python -m lmis_pipeline.nigeria_main
+uv run python -m lmis_pipeline.kenya_main      # DHIS2 api, no browser, see KENYA.md
 # HIV
 uv run python -m lmis_pipeline.main --program TARV --product-category-file data/LMIS_HIV_category.xlsx
 uv run python -m lmis_pipeline.malawi_main --program HIV --product-category-file data/LMIS_HIV_category.xlsx
+
+# Every pipeline, one after another (jobs and order in run_all.yaml)
+uv run python -m lmis_pipeline.run_all
+uv run python -m lmis_pipeline.run_all --only MZ-FP,KE --no-upload
+uv run python -m lmis_pipeline.run_all --list
 
 # Reconcile against a manually-downloaded baseline file
 uv run python -m lmis_pipeline.main --baseline path/to/manual_download.xlsx
@@ -70,12 +76,77 @@ uv run lmis-mz-pipeline
 
 Watch it run instead of headless: set `headless: false` in `config.yaml`.
 
+## Uploading to Fabric
+
+After a successful run, every country uploads the files the Main LMIS
+notebooks read to the lakehouse (`fabric:` in each config, on by default).
+
+**Signing in.** Each upload uses the first of these that works:
+
+1. **A service principal**, if `LMIS_FABRIC_CLIENT_ID` and
+   `LMIS_FABRIC_CLIENT_SECRET` are in `.env`. The only option with no person
+   involved, for an unattended server (see below).
+2. **Your `az login`**, if the Azure CLI is installed and signed in.
+3. **A saved browser sign-in.** After one browser sign-in, the token is kept
+   in your Windows account's encrypted cache and reused silently, usually for
+   about 90 days (your organisation's sign-in rules can shorten that).
+4. **A new browser window**, only if `fabric.allow_browser_sign_in` is true.
+
+Sign in once, ahead of the scheduled runs, and check it works:
+
+```
+uv run python -m lmis_pipeline.fabric_upload --sign-in
+uv run python -m lmis_pipeline.fabric_upload --check
+```
+
+Do this as the same Windows user the scheduled task runs as; the saved
+sign-in belongs to that user. When it eventually expires, `--check` fails
+and the uploads fail with a message saying to sign in again.
+
+**Unattended server (Nigeria).** `config_nigeria.yaml` has
+`allow_browser_sign_in: false`, so a run there never waits on a window
+nobody will see. Either sign in with `--sign-in --config config_nigeria.yaml`
+over Remote Desktop and repeat when it expires, or use a service principal,
+which needs your Fabric admin to:
+- create an app registration in the tenant, with a client secret;
+- allow service principals to use Fabric APIs (Fabric admin portal,
+  developer settings);
+- add the app to `disc_dev_workspace` as Contributor.
+
+Then put `LMIS_FABRIC_CLIENT_ID=` and `LMIS_FABRIC_CLIENT_SECRET=` in that
+server's `.env`. Treat the secret like a password; it expires on the date set
+when it was created.
+
+| Country | Uploaded | To |
+|---|---|---|
+| MZ | `LMIS_MZ_auto.csv`, `LMIS_MZ_hist_auto.csv`; `--program TARV` files go up as `LMIS_MZ_HIV_auto.csv` / `LMIS_MZ_HIV_hist_auto.csv` | `Files/supply_data/raw/LMIS_data` |
+| MW | `LMIS_MW_auto.csv`, `LMIS_MW_hist_auto.csv`, `LMIS_MW_HIV_auto.csv`, `LMIS_MW_HIV_hist_auto.csv` | `Files/supply_data/raw/LMIS_data` |
+| NG | each window's extract, `LMIS_NG_yyyy_mm_to_mm.xlsx` | `Files/supply_data/raw/LMIS_data` |
+| KE | the two pivot parquet files (see `KENYA.md`) | `Files/supply_data/raw/kenya/...` |
+
+Only the `.csv` masters are uploaded for MZ and MW, never the `.xlsx`, and
+never `LMIS_MZ.csv` or the `LMIS_MW_yyyy_mm.csv` archive, which the
+notebook manages itself (`fabric.allowed_name_patterns`).
+
+Before replacing a file in Fabric:
+- **It refuses if the local file is more than 1% smaller** than the one in
+  Fabric (`fabric.max_shrink_pct`), which usually means the local copy is
+  behind. Check it, then rerun with `--force-upload` if it's right.
+- **It keeps the old one** in `LMIS_data/retired/upload_<run time>/`
+  (`fabric.keep_previous`). Clear that folder now and then.
+
+A refused or failed upload exits with code 1 and leaves the local files as
+they are. `--no-upload` skips the upload for one run; `fabric.upload: false`
+turns it off for a country.
+
 ## Project layout
 
 ```
 config.yaml                          # Mozambique (SIMAM) config - everything hot-swappable
 config_malawi.yaml                   # Malawi config - entirely separate from the above
 config_nigeria.yaml                  # Nigeria config - also separate
+config_kenya.yaml                    # Kenya config - DHIS2 api requests, no browser
+run_all.yaml                         # which pipelines run_all runs, in order, with their arguments
 .env.example                         # copy to .env, fill in real credentials (both countries)
 pyproject.toml                       # dependencies + console script entry points
 src/lmis_pipeline/
@@ -86,15 +157,19 @@ src/lmis_pipeline/
   malawi_scraper.py     Malawi driver: login, navigate, generate + download report (MalawiScraper)
   nigeria_scraper.py    Nigeria driver: login, pick two month window, export download (NigeriaScraper)
   landing.py           raw downloaded-file staging (shared)
+  fabric_upload.py     upload finished outputs to the Fabric lakehouse (shared)
   extract.py            read downloaded file + upsert into master workbook (shared)
   schema_validation.py  pandera structural checks
   reconciliation.py      automated vs. manual-baseline comparison (shared)
   main.py                 Mozambique orchestrator + CLI
   malawi_main.py           Malawi orchestrator + CLI (loops over N months' periods)
   nigeria_main.py          Nigeria orchestrator + CLI (one two month window, lands the xlsx as is)
+  kenya_main.py            Kenya orchestrator + CLI (DHIS2 analytics csvs -> parquet -> Fabric, see KENYA.md)
+  run_all.py               runs every country's main in turn (jobs in run_all.yaml)
 run_data/               gitignored - Mozambique's screenshots, landing zone, extracts, session state
 run_data_malawi/        gitignored - same, for Malawi
 run_data_nigeria/       gitignored - same, for Nigeria
+run_data_kenya/         gitignored - Kenya's landing csvs, parquet extracts, logs
 ```
 
 ## Call graph

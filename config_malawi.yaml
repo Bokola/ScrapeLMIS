@@ -276,3 +276,25 @@ dedup_key:
   - "Facility Code"
   - "Product Code"
   - "Period"
+
+fabric:
+  # after a successful run, upload the output the Main LMIS notebooks read to
+  # the lakehouse; --no-upload skips it for one run. sign in uses your
+  # `az login` token, then a browser window if that has expired
+  upload: true
+  account_url: "https://onelake.dfs.fabric.microsoft.com"
+  workspace: "disc_dev_workspace"
+  lakehouse: "disc_dev_lakehouse.Lakehouse"
+  tenant_id: "cd9cb8ec-e621-472a-979a-549ab5ba2470"
+  allow_browser_sign_in: true
+  # RAW_DATA_PATH in Main_LMIS_Consumption_Pipeline and Main_LMIS_HIV_Consumption_Pipeline
+  dest_dir: "Files/supply_data/raw/LMIS_data"
+  # refuse to replace a file in fabric with one more than this much smaller,
+  # a sign the local copy is behind (--force-upload overrides it once)
+  max_shrink_pct: 1
+  # move the file being replaced to <dest_dir>/retired/upload_<run time>/
+  keep_previous: true
+  # only these names may be written, the files the notebooks read; never the
+  # per month archive LMIS_MW_yyyy_mm.csv, which the FP notebook builds itself
+  allowed_name_patterns:
+    - 'LMIS_MW(_HIV)?(_hist)?_auto\.csv'

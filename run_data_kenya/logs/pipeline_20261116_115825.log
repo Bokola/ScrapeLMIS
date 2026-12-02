@@ -1,0 +1,74 @@
+2026-11-16 11:58:25 INFO     __main__: Logging this run to run_data_kenya\logs\pipeline_20261116_115825.log
+2026-11-16 11:58:25 INFO     __main__: Periods: 202609, 202610, 202611
+2026-11-16 11:58:25 INFO     __main__: Pivots: 1, 2
+2026-11-16 11:58:25 INFO     __main__: === pivot 1 (consumption): 6 groups x 3 months ===
+2026-11-16 11:58:25 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202609 (attempt 1 of 3)
+2026-11-16 11:58:25 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202610 (attempt 1 of 3)
+2026-11-16 11:58:25 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202611 (attempt 1 of 3)
+2026-11-16 11:58:26 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202609 (attempt 1 of 3)
+2026-11-16 11:58:26 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202611: 1,185 rows
+2026-11-16 11:58:49 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202610 (attempt 1 of 3)
+2026-11-16 11:58:49 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202610: 1,185 rows
+2026-11-16 11:58:49 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202611 (attempt 1 of 3)
+2026-11-16 11:58:49 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202609: 1,185 rows
+2026-11-16 11:58:49 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202609 (attempt 1 of 3)
+2026-11-16 11:58:49 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202609: 1,230 rows
+2026-11-16 11:58:49 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202610 (attempt 1 of 3)
+2026-11-16 11:58:49 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202611: 1,230 rows
+2026-11-16 11:58:50 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202611 (attempt 1 of 3)
+2026-11-16 11:58:50 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202610: 1,230 rows
+2026-11-16 11:58:51 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202609 (attempt 1 of 3)
+2026-11-16 11:58:51 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202611: 3,316 rows
+2026-11-16 11:58:52 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202610 (attempt 1 of 3)
+2026-11-16 11:58:52 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202609: 3,316 rows
+2026-11-16 11:58:52 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202611 (attempt 1 of 3)
+2026-11-16 11:58:52 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202610: 3,316 rows
+2026-11-16 11:58:53 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202609 (attempt 1 of 3)
+2026-11-16 11:58:53 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202611: 4,472 rows
+2026-11-16 11:58:57 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202610 (attempt 1 of 3)
+2026-11-16 11:58:57 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202609: 4,472 rows
+2026-11-16 11:58:58 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202611 (attempt 1 of 3)
+2026-11-16 11:58:58 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202610: 4,472 rows
+2026-11-16 11:58:59 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202609 (attempt 1 of 3)
+2026-11-16 11:58:59 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202611: 6,428 rows
+2026-11-16 11:59:00 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202610 (attempt 1 of 3)
+2026-11-16 11:59:00 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202609: 1,309 rows
+2026-11-16 11:59:02 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202611 (attempt 1 of 3)
+2026-11-16 11:59:02 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202610: 1,309 rows
+2026-11-16 11:59:02 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202611: 1,309 rows
+2026-11-16 11:59:02 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202609: 6,428 rows
+2026-11-16 11:59:08 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202610: 6,428 rows
+2026-11-16 11:59:11 INFO     __main__: pivot 1 (consumption): combined 18 csvs into run_data_kenya\extracts\2026\11\16\ke_consumption_combined.parquet (53,820 rows)
+2026-11-16 11:59:11 INFO     __main__: === pivot 2 (new elements): 5 groups x 3 months ===
+2026-11-16 11:59:11 INFO     __main__: Requesting P2_Group_1 202609 (attempt 1 of 3)
+2026-11-16 11:59:11 INFO     __main__: Requesting P2_Group_1 202610 (attempt 1 of 3)
+2026-11-16 11:59:11 INFO     __main__: Requesting P2_Group_1 202611 (attempt 1 of 3)
+2026-11-16 11:59:12 INFO     __main__: Requesting P2_Group_2 202609 (attempt 1 of 3)
+2026-11-16 11:59:12 INFO     __main__: P2_Group_1 202611: 1,846 rows
+2026-11-16 11:59:24 INFO     __main__: Requesting P2_Group_2 202610 (attempt 1 of 3)
+2026-11-16 11:59:24 INFO     __main__: P2_Group_1 202609: 1,846 rows
+2026-11-16 11:59:24 INFO     __main__: Requesting P2_Group_2 202611 (attempt 1 of 3)
+2026-11-16 11:59:24 INFO     __main__: P2_Group_1 202610: 1,846 rows
+2026-11-16 11:59:25 INFO     __main__: Requesting P2_Group_3 202609 (attempt 1 of 3)
+2026-11-16 11:59:25 INFO     __main__: P2_Group_2 202611: 5,501 rows
+2026-11-16 11:59:25 INFO     __main__: Requesting P2_Group_3 202610 (attempt 1 of 3)
+2026-11-16 11:59:25 INFO     __main__: P2_Group_2 202609: 5,501 rows
+2026-11-16 11:59:26 INFO     __main__: Requesting P2_Group_3 202611 (attempt 1 of 3)
+2026-11-16 11:59:26 INFO     __main__: P2_Group_2 202610: 5,501 rows
+2026-11-16 11:59:27 INFO     __main__: Requesting P2_Group_4 202609 (attempt 1 of 3)
+2026-11-16 11:59:27 INFO     __main__: P2_Group_3 202609: 6,361 rows
+2026-11-16 11:59:27 INFO     __main__: Requesting P2_Group_4 202610 (attempt 1 of 3)
+2026-11-16 11:59:27 INFO     __main__: P2_Group_3 202611: 6,361 rows
+2026-11-16 11:59:28 INFO     __main__: Requesting P2_Group_4 202611 (attempt 1 of 3)
+2026-11-16 11:59:28 INFO     __main__: P2_Group_3 202610: 6,361 rows
+2026-11-16 11:59:28 INFO     __main__: Requesting P2_Group_5 202609 (attempt 1 of 3)
+2026-11-16 11:59:28 INFO     __main__: P2_Group_4 202609: 2,663 rows
+2026-11-16 11:59:28 INFO     __main__: Requesting P2_Group_5 202610 (attempt 1 of 3)
+2026-11-16 11:59:28 INFO     __main__: P2_Group_4 202611: 2,663 rows
+2026-11-16 11:59:28 INFO     __main__: Requesting P2_Group_5 202611 (attempt 1 of 3)
+2026-11-16 11:59:28 INFO     __main__: P2_Group_4 202610: 2,663 rows
+2026-11-16 11:59:28 INFO     __main__: P2_Group_5 202609: 1,569 rows
+2026-11-16 11:59:29 INFO     __main__: P2_Group_5 202611: 1,569 rows
+2026-11-16 11:59:29 INFO     __main__: P2_Group_5 202610: 1,569 rows
+2026-11-16 11:59:31 INFO     __main__: pivot 2 (new elements): combined 15 csvs into run_data_kenya\extracts\2026\11\16\pivot2\ke_consumption_pivot2_combined.parquet (53,820 rows)
+2026-11-16 11:59:31 INFO     __main__: Fabric upload skipped

@@ -1,0 +1,251 @@
+2026-11-16 12:14:14 INFO     __main__: Logging this run to run_data_kenya\logs\pipeline_20261116_121414.log
+2026-11-16 12:14:14 INFO     __main__: The backfill folders keep their fixed names whatever month it starts from
+2026-11-16 12:14:14 INFO     __main__: Periods: 202601, 202602, 202603, 202604, 202605, 202606, 202607, 202608, 202609, 202610, 202611
+2026-11-16 12:14:14 INFO     __main__: Pivots: 1, 2 (backfill)
+2026-11-16 12:14:14 INFO     __main__: === pivot 1 (consumption): 6 groups x 11 months ===
+2026-11-16 12:14:14 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202601 (attempt 1 of 3)
+2026-11-16 12:14:14 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202602 (attempt 1 of 3)
+2026-11-16 12:14:14 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202603 (attempt 1 of 3)
+2026-11-16 12:14:36 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202604 (attempt 1 of 3)
+2026-11-16 12:14:36 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202601: 1,185 rows
+2026-11-16 12:14:36 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202605 (attempt 1 of 3)
+2026-11-16 12:14:36 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202603: 1,185 rows
+2026-11-16 12:14:36 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202606 (attempt 1 of 3)
+2026-11-16 12:14:36 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202602: 1,185 rows
+2026-11-16 12:14:37 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202607 (attempt 1 of 3)
+2026-11-16 12:14:37 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202605: 1,185 rows
+2026-11-16 12:14:37 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202608 (attempt 1 of 3)
+2026-11-16 12:14:37 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202604: 1,185 rows
+2026-11-16 12:14:37 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202609 (attempt 1 of 3)
+2026-11-16 12:14:37 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202606: 1,185 rows
+2026-11-16 12:14:38 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202610 (attempt 1 of 3)
+2026-11-16 12:14:38 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202609: 1,185 rows
+2026-11-16 12:14:38 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202611 (attempt 1 of 3)
+2026-11-16 12:14:38 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202610: 1,185 rows
+2026-11-16 12:14:38 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202601 (attempt 1 of 3)
+2026-11-16 12:14:38 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202608: 1,185 rows
+2026-11-16 12:14:39 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202602 (attempt 1 of 3)
+2026-11-16 12:14:39 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202607: 1,185 rows
+2026-11-16 12:14:39 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202603 (attempt 1 of 3)
+2026-11-16 12:14:39 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202611: 1,185 rows
+2026-11-16 12:14:40 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202604 (attempt 1 of 3)
+2026-11-16 12:14:40 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202601: 1,230 rows
+2026-11-16 12:14:40 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202605 (attempt 1 of 3)
+2026-11-16 12:14:40 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202602: 1,230 rows
+2026-11-16 12:14:40 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202606 (attempt 1 of 3)
+2026-11-16 12:14:40 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202603: 1,230 rows
+2026-11-16 12:14:41 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202607 (attempt 1 of 3)
+2026-11-16 12:14:41 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202604: 1,230 rows
+2026-11-16 12:14:41 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202608 (attempt 1 of 3)
+2026-11-16 12:14:41 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202605: 1,230 rows
+2026-11-16 12:14:41 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202609 (attempt 1 of 3)
+2026-11-16 12:14:41 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202606: 1,230 rows
+2026-11-16 12:14:42 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202610 (attempt 1 of 3)
+2026-11-16 12:14:42 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202609: 1,230 rows
+2026-11-16 12:14:42 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202611 (attempt 1 of 3)
+2026-11-16 12:14:42 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202610: 1,230 rows
+2026-11-16 12:14:43 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202601 (attempt 1 of 3)
+2026-11-16 12:14:43 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202602 (attempt 1 of 3)
+2026-11-16 12:14:43 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202611: 1,230 rows
+2026-11-16 12:14:43 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202603 (attempt 1 of 3)
+2026-11-16 12:14:43 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202607: 1,230 rows
+2026-11-16 12:14:43 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202608: 1,230 rows
+2026-11-16 12:14:46 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202604 (attempt 1 of 3)
+2026-11-16 12:14:46 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202601: 3,316 rows
+2026-11-16 12:14:46 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202605 (attempt 1 of 3)
+2026-11-16 12:14:46 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202603: 3,316 rows
+2026-11-16 12:14:47 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202606 (attempt 1 of 3)
+2026-11-16 12:14:47 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202602: 3,316 rows
+2026-11-16 12:14:50 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202607 (attempt 1 of 3)
+2026-11-16 12:14:50 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202605: 3,316 rows
+2026-11-16 12:14:50 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202608 (attempt 1 of 3)
+2026-11-16 12:14:50 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202604: 3,316 rows
+2026-11-16 12:14:50 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202609 (attempt 1 of 3)
+2026-11-16 12:14:50 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202606: 3,316 rows
+2026-11-16 12:14:51 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202610 (attempt 1 of 3)
+2026-11-16 12:14:51 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202609: 3,316 rows
+2026-11-16 12:14:52 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202611 (attempt 1 of 3)
+2026-11-16 12:14:52 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202610: 3,316 rows
+2026-11-16 12:14:53 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202601 (attempt 1 of 3)
+2026-11-16 12:14:53 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202611: 3,316 rows
+2026-11-16 12:14:53 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202602 (attempt 1 of 3)
+2026-11-16 12:14:53 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202607: 3,316 rows
+2026-11-16 12:14:53 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202603 (attempt 1 of 3)
+2026-11-16 12:14:53 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202608: 3,316 rows
+2026-11-16 12:15:00 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202604 (attempt 1 of 3)
+2026-11-16 12:15:00 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202602: 4,472 rows
+2026-11-16 12:15:01 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202605 (attempt 1 of 3)
+2026-11-16 12:15:01 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202603: 4,472 rows
+2026-11-16 12:15:01 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202606 (attempt 1 of 3)
+2026-11-16 12:15:01 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202601: 4,472 rows
+2026-11-16 12:15:07 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202607 (attempt 1 of 3)
+2026-11-16 12:15:07 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202606: 4,472 rows
+2026-11-16 12:15:07 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202608 (attempt 1 of 3)
+2026-11-16 12:15:07 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202605: 4,472 rows
+2026-11-16 12:15:07 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202609 (attempt 1 of 3)
+2026-11-16 12:15:07 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202604: 4,472 rows
+2026-11-16 12:15:08 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202610 (attempt 1 of 3)
+2026-11-16 12:15:08 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202609: 4,472 rows
+2026-11-16 12:15:09 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202611 (attempt 1 of 3)
+2026-11-16 12:15:09 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202610: 4,472 rows
+2026-11-16 12:15:10 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202601 (attempt 1 of 3)
+2026-11-16 12:15:10 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202611: 4,472 rows
+2026-11-16 12:15:11 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202602 (attempt 1 of 3)
+2026-11-16 12:15:11 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202608: 4,472 rows
+2026-11-16 12:15:12 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202603 (attempt 1 of 3)
+2026-11-16 12:15:12 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202607: 4,472 rows
+2026-11-16 12:15:23 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202604 (attempt 1 of 3)
+2026-11-16 12:15:23 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202601: 6,428 rows
+2026-11-16 12:15:25 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202605 (attempt 1 of 3)
+2026-11-16 12:15:25 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202602: 6,428 rows
+2026-11-16 12:15:26 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202606 (attempt 1 of 3)
+2026-11-16 12:15:26 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202603: 6,428 rows
+2026-11-16 12:15:36 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202607 (attempt 1 of 3)
+2026-11-16 12:15:36 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202604: 6,428 rows
+2026-11-16 12:15:38 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202608 (attempt 1 of 3)
+2026-11-16 12:15:38 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202606: 6,428 rows
+2026-11-16 12:15:39 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202609 (attempt 1 of 3)
+2026-11-16 12:15:39 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202605: 6,428 rows
+2026-11-16 12:15:41 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202610 (attempt 1 of 3)
+2026-11-16 12:15:41 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202609: 6,428 rows
+2026-11-16 12:15:42 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202611 (attempt 1 of 3)
+2026-11-16 12:15:42 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202610: 6,428 rows
+2026-11-16 12:15:43 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202601 (attempt 1 of 3)
+2026-11-16 12:15:43 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202611: 6,428 rows
+2026-11-16 12:15:45 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202602 (attempt 1 of 3)
+2026-11-16 12:15:45 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202601: 1,309 rows
+2026-11-16 12:15:46 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202603 (attempt 1 of 3)
+2026-11-16 12:15:46 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202602: 1,309 rows
+2026-11-16 12:15:47 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202604 (attempt 1 of 3)
+2026-11-16 12:15:47 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202607: 6,428 rows
+2026-11-16 12:15:47 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202605 (attempt 1 of 3)
+2026-11-16 12:15:47 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202608: 6,428 rows
+2026-11-16 12:15:48 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202606 (attempt 1 of 3)
+2026-11-16 12:15:48 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202603: 1,309 rows
+2026-11-16 12:15:48 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202607 (attempt 1 of 3)
+2026-11-16 12:15:48 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202604: 1,309 rows
+2026-11-16 12:15:48 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202608 (attempt 1 of 3)
+2026-11-16 12:15:48 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202605: 1,309 rows
+2026-11-16 12:15:49 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202609 (attempt 1 of 3)
+2026-11-16 12:15:49 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202606: 1,309 rows
+2026-11-16 12:15:49 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202610 (attempt 1 of 3)
+2026-11-16 12:15:49 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202609: 1,309 rows
+2026-11-16 12:15:49 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202611 (attempt 1 of 3)
+2026-11-16 12:15:49 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202607: 1,309 rows
+2026-11-16 12:15:50 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202610: 1,309 rows
+2026-11-16 12:15:50 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202608: 1,309 rows
+2026-11-16 12:15:50 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202611: 1,309 rows
+2026-11-16 12:15:56 INFO     __main__: pivot 1 (consumption): combined 66 csvs into run_data_kenya\extracts\2026\11\16\ke_consumption_combined.parquet (197,340 rows)
+2026-11-16 12:15:56 INFO     __main__: === pivot 2 (new elements): 5 groups x 11 months ===
+2026-11-16 12:15:56 INFO     __main__: Requesting P2_Group_1 202601 (attempt 1 of 3)
+2026-11-16 12:15:56 INFO     __main__: Requesting P2_Group_1 202602 (attempt 1 of 3)
+2026-11-16 12:15:56 INFO     __main__: Requesting P2_Group_1 202603 (attempt 1 of 3)
+2026-11-16 12:16:06 INFO     __main__: Requesting P2_Group_1 202604 (attempt 1 of 3)
+2026-11-16 12:16:06 INFO     __main__: P2_Group_1 202601: 1,846 rows
+2026-11-16 12:16:06 INFO     __main__: Requesting P2_Group_1 202605 (attempt 1 of 3)
+2026-11-16 12:16:06 INFO     __main__: P2_Group_1 202602: 1,846 rows
+2026-11-16 12:16:06 INFO     __main__: P2_Group_1 202603: 1,846 rows
+2026-11-16 12:16:06 INFO     __main__: Requesting P2_Group_1 202606 (attempt 1 of 3)
+2026-11-16 12:16:07 INFO     __main__: P2_Group_1 202604: 1,846 rows
+2026-11-16 12:16:07 INFO     __main__: Requesting P2_Group_1 202607 (attempt 1 of 3)
+2026-11-16 12:16:07 INFO     __main__: Requesting P2_Group_1 202608 (attempt 1 of 3)
+2026-11-16 12:16:07 INFO     __main__: P2_Group_1 202606: 1,846 rows
+2026-11-16 12:16:07 INFO     __main__: P2_Group_1 202605: 1,846 rows
+2026-11-16 12:16:07 INFO     __main__: Requesting P2_Group_1 202609 (attempt 1 of 3)
+2026-11-16 12:16:07 INFO     __main__: Requesting P2_Group_1 202610 (attempt 1 of 3)
+2026-11-16 12:16:07 INFO     __main__: P2_Group_1 202609: 1,846 rows
+2026-11-16 12:16:08 INFO     __main__: Requesting P2_Group_1 202611 (attempt 1 of 3)
+2026-11-16 12:16:08 INFO     __main__: P2_Group_1 202608: 1,846 rows
+2026-11-16 12:16:08 INFO     __main__: Requesting P2_Group_2 202601 (attempt 1 of 3)
+2026-11-16 12:16:08 INFO     __main__: P2_Group_1 202610: 1,846 rows
+2026-11-16 12:16:08 INFO     __main__: Requesting P2_Group_2 202602 (attempt 1 of 3)
+2026-11-16 12:16:08 INFO     __main__: P2_Group_1 202607: 1,846 rows
+2026-11-16 12:16:08 INFO     __main__: Requesting P2_Group_2 202603 (attempt 1 of 3)
+2026-11-16 12:16:08 INFO     __main__: P2_Group_1 202611: 1,846 rows
+2026-11-16 12:16:10 INFO     __main__: Requesting P2_Group_2 202604 (attempt 1 of 3)
+2026-11-16 12:16:10 INFO     __main__: P2_Group_2 202601: 5,501 rows
+2026-11-16 12:16:10 INFO     __main__: Requesting P2_Group_2 202605 (attempt 1 of 3)
+2026-11-16 12:16:10 INFO     __main__: P2_Group_2 202602: 5,501 rows
+2026-11-16 12:16:10 INFO     __main__: Requesting P2_Group_2 202606 (attempt 1 of 3)
+2026-11-16 12:16:10 INFO     __main__: P2_Group_2 202603: 5,501 rows
+2026-11-16 12:16:12 INFO     __main__: Requesting P2_Group_2 202607 (attempt 1 of 3)
+2026-11-16 12:16:12 INFO     __main__: P2_Group_2 202604: 5,501 rows
+2026-11-16 12:16:12 INFO     __main__: Requesting P2_Group_2 202608 (attempt 1 of 3)
+2026-11-16 12:16:12 INFO     __main__: P2_Group_2 202605: 5,501 rows
+2026-11-16 12:16:13 INFO     __main__: Requesting P2_Group_2 202609 (attempt 1 of 3)
+2026-11-16 12:16:13 INFO     __main__: P2_Group_2 202606: 5,501 rows
+2026-11-16 12:16:13 INFO     __main__: Requesting P2_Group_2 202610 (attempt 1 of 3)
+2026-11-16 12:16:13 INFO     __main__: P2_Group_2 202609: 5,501 rows
+2026-11-16 12:16:14 INFO     __main__: Requesting P2_Group_2 202611 (attempt 1 of 3)
+2026-11-16 12:16:14 INFO     __main__: P2_Group_2 202610: 5,501 rows
+2026-11-16 12:16:15 INFO     __main__: Requesting P2_Group_3 202601 (attempt 1 of 3)
+2026-11-16 12:16:15 INFO     __main__: P2_Group_2 202607: 5,501 rows
+2026-11-16 12:16:15 INFO     __main__: Requesting P2_Group_3 202602 (attempt 1 of 3)
+2026-11-16 12:16:15 INFO     __main__: P2_Group_2 202608: 5,501 rows
+2026-11-16 12:16:15 INFO     __main__: Requesting P2_Group_3 202603 (attempt 1 of 3)
+2026-11-16 12:16:15 INFO     __main__: P2_Group_2 202611: 5,501 rows
+2026-11-16 12:16:17 INFO     __main__: Requesting P2_Group_3 202604 (attempt 1 of 3)
+2026-11-16 12:16:17 INFO     __main__: P2_Group_3 202601: 6,361 rows
+2026-11-16 12:16:17 INFO     __main__: Requesting P2_Group_3 202605 (attempt 1 of 3)
+2026-11-16 12:16:17 INFO     __main__: P2_Group_3 202602: 6,361 rows
+2026-11-16 12:16:17 INFO     __main__: Requesting P2_Group_3 202606 (attempt 1 of 3)
+2026-11-16 12:16:17 INFO     __main__: P2_Group_3 202603: 6,361 rows
+2026-11-16 12:16:19 INFO     __main__: Requesting P2_Group_3 202607 (attempt 1 of 3)
+2026-11-16 12:16:19 INFO     __main__: P2_Group_3 202604: 6,361 rows
+2026-11-16 12:16:19 INFO     __main__: Requesting P2_Group_3 202608 (attempt 1 of 3)
+2026-11-16 12:16:19 INFO     __main__: P2_Group_3 202605: 6,361 rows
+2026-11-16 12:16:19 INFO     __main__: Requesting P2_Group_3 202609 (attempt 1 of 3)
+2026-11-16 12:16:19 INFO     __main__: P2_Group_3 202606: 6,361 rows
+2026-11-16 12:16:20 INFO     __main__: Requesting P2_Group_3 202610 (attempt 1 of 3)
+2026-11-16 12:16:20 INFO     __main__: P2_Group_3 202609: 6,361 rows
+2026-11-16 12:16:22 INFO     __main__: Requesting P2_Group_3 202611 (attempt 1 of 3)
+2026-11-16 12:16:22 INFO     __main__: P2_Group_3 202607: 6,361 rows
+2026-11-16 12:16:22 INFO     __main__: Requesting P2_Group_4 202601 (attempt 1 of 3)
+2026-11-16 12:16:22 INFO     __main__: P2_Group_3 202610: 6,361 rows
+2026-11-16 12:16:22 INFO     __main__: Requesting P2_Group_4 202602 (attempt 1 of 3)
+2026-11-16 12:16:22 INFO     __main__: P2_Group_3 202608: 6,361 rows
+2026-11-16 12:16:23 INFO     __main__: Requesting P2_Group_4 202603 (attempt 1 of 3)
+2026-11-16 12:16:23 INFO     __main__: P2_Group_3 202611: 6,361 rows
+2026-11-16 12:16:23 INFO     __main__: Requesting P2_Group_4 202604 (attempt 1 of 3)
+2026-11-16 12:16:23 INFO     __main__: P2_Group_4 202601: 2,663 rows
+2026-11-16 12:16:23 INFO     __main__: Requesting P2_Group_4 202605 (attempt 1 of 3)
+2026-11-16 12:16:23 INFO     __main__: P2_Group_4 202602: 2,663 rows
+2026-11-16 12:16:24 INFO     __main__: Requesting P2_Group_4 202606 (attempt 1 of 3)
+2026-11-16 12:16:24 INFO     __main__: P2_Group_4 202603: 2,663 rows
+2026-11-16 12:16:24 INFO     __main__: Requesting P2_Group_4 202607 (attempt 1 of 3)
+2026-11-16 12:16:24 INFO     __main__: P2_Group_4 202605: 2,663 rows
+2026-11-16 12:16:24 INFO     __main__: Requesting P2_Group_4 202608 (attempt 1 of 3)
+2026-11-16 12:16:24 INFO     __main__: P2_Group_4 202604: 2,663 rows
+2026-11-16 12:16:25 INFO     __main__: Requesting P2_Group_4 202609 (attempt 1 of 3)
+2026-11-16 12:16:25 INFO     __main__: P2_Group_4 202608: 2,663 rows
+2026-11-16 12:16:25 INFO     __main__: Requesting P2_Group_4 202610 (attempt 1 of 3)
+2026-11-16 12:16:25 INFO     __main__: P2_Group_4 202606: 2,663 rows
+2026-11-16 12:16:25 INFO     __main__: P2_Group_4 202607: 2,663 rows
+2026-11-16 12:16:25 INFO     __main__: Requesting P2_Group_4 202611 (attempt 1 of 3)
+2026-11-16 12:16:25 INFO     __main__: Requesting P2_Group_5 202601 (attempt 1 of 3)
+2026-11-16 12:16:25 INFO     __main__: P2_Group_4 202609: 2,663 rows
+2026-11-16 12:16:25 INFO     __main__: Requesting P2_Group_5 202602 (attempt 1 of 3)
+2026-11-16 12:16:25 INFO     __main__: P2_Group_4 202610: 2,663 rows
+2026-11-16 12:16:25 INFO     __main__: Requesting P2_Group_5 202603 (attempt 1 of 3)
+2026-11-16 12:16:25 INFO     __main__: P2_Group_4 202611: 2,663 rows
+2026-11-16 12:16:26 INFO     __main__: Requesting P2_Group_5 202604 (attempt 1 of 3)
+2026-11-16 12:16:26 INFO     __main__: Requesting P2_Group_5 202605 (attempt 1 of 3)
+2026-11-16 12:16:26 INFO     __main__: Requesting P2_Group_5 202606 (attempt 1 of 3)
+2026-11-16 12:16:26 INFO     __main__: P2_Group_5 202601: 1,569 rows
+2026-11-16 12:16:26 INFO     __main__: P2_Group_5 202603: 1,569 rows
+2026-11-16 12:16:26 INFO     __main__: P2_Group_5 202602: 1,569 rows
+2026-11-16 12:16:26 INFO     __main__: Requesting P2_Group_5 202607 (attempt 1 of 3)
+2026-11-16 12:16:26 INFO     __main__: P2_Group_5 202604: 1,569 rows
+2026-11-16 12:16:27 INFO     __main__: Requesting P2_Group_5 202608 (attempt 1 of 3)
+2026-11-16 12:16:27 INFO     __main__: P2_Group_5 202605: 1,569 rows
+2026-11-16 12:16:27 INFO     __main__: Requesting P2_Group_5 202609 (attempt 1 of 3)
+2026-11-16 12:16:27 INFO     __main__: P2_Group_5 202606: 1,569 rows
+2026-11-16 12:16:27 INFO     __main__: Requesting P2_Group_5 202610 (attempt 1 of 3)
+2026-11-16 12:16:27 INFO     __main__: P2_Group_5 202609: 1,569 rows
+2026-11-16 12:16:27 INFO     __main__: Requesting P2_Group_5 202611 (attempt 1 of 3)
+2026-11-16 12:16:27 INFO     __main__: P2_Group_5 202610: 1,569 rows
+2026-11-16 12:16:27 INFO     __main__: P2_Group_5 202608: 1,569 rows
+2026-11-16 12:16:27 INFO     __main__: P2_Group_5 202607: 1,569 rows
+2026-11-16 12:16:27 INFO     __main__: P2_Group_5 202611: 1,569 rows
+2026-11-16 12:16:31 INFO     __main__: pivot 2 (new elements): combined 55 csvs into run_data_kenya\extracts\2026\11\16\pivot2\ke_consumption_pivot2_combined.parquet (197,340 rows)
+2026-11-16 12:16:31 INFO     __main__: Fabric upload skipped

@@ -19,6 +19,7 @@ import pandas as pd
 
 from .config import Config, ConfigError
 from .extract import upsert_to_excel_and_csv
+from .fabric_upload import add_upload_arguments, upload_outputs
 from .logger import enable_file_logging, get_logger
 from .malawi_scraper import ScraperError, open_browser
 from .periods import (
@@ -341,6 +342,7 @@ def main() -> int:
             "validated against real Malawi HIV product naming."
         ),
     )
+    add_upload_arguments(parser)
     args = parser.parse_args()
 
     try:
@@ -377,7 +379,8 @@ def main() -> int:
     if cfg.get("output.write_xlsx", True):
         print(f"Master workbook: {xlsx_path}")
     print(f"Master CSV: {csv_path}")
-    return 0
+    # only the csv goes to fabric, the notebooks read it
+    return upload_outputs(cfg, [Path(csv_path)], args.no_upload, args.force_upload)
 
 
 if __name__ == "__main__":

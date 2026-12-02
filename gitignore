@@ -1,0 +1,10 @@
+.env
+run_data/
+run_data_malawi/
+run_data_nigeria/
+run_data_kenya/
+.venv/
+__pycache__/
+*.pyc
+*.csv
+*.xlsx

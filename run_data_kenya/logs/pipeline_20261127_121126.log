@@ -1,0 +1,446 @@
+2026-11-27 12:11:26 INFO     __main__: Logging this run to run_data_kenya\logs\pipeline_20261127_121126.log
+2026-11-27 12:11:26 INFO     __main__: Periods: 202609, 202610, 202611
+2026-11-27 12:11:26 INFO     __main__: Pivots: 1, 2
+2026-11-27 12:11:26 INFO     __main__: === pivot 1 (consumption): 6 groups x 3 months ===
+2026-11-27 12:11:26 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202609 (attempt 1 of 3)
+2026-11-27 12:11:26 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202610 (attempt 1 of 3)
+2026-11-27 12:11:26 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202611 (attempt 1 of 3)
+2026-11-27 12:11:27 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202609 (attempt 1 of 3)
+2026-11-27 12:11:27 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202611: 1,186 rows
+2026-11-27 12:11:46 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202610 (attempt 1 of 3)
+2026-11-27 12:11:46 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202611 (attempt 1 of 3)
+2026-11-27 12:11:46 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202610: 1,186 rows
+2026-11-27 12:11:46 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202609: 1,186 rows
+2026-11-27 12:11:46 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202609 (attempt 1 of 3)
+2026-11-27 12:11:46 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202609: 1,230 rows
+2026-11-27 12:11:46 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202610 (attempt 1 of 3)
+2026-11-27 12:11:46 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202611: 1,230 rows
+2026-11-27 12:11:47 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202611 (attempt 1 of 3)
+2026-11-27 12:11:47 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202610: 1,230 rows
+2026-11-27 12:11:48 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202609 (attempt 1 of 3)
+2026-11-27 12:11:48 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202611: 3,316 rows
+2026-11-27 12:11:49 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202610 (attempt 1 of 3)
+2026-11-27 12:11:49 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202609: 3,316 rows
+2026-11-27 12:11:49 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202611 (attempt 1 of 3)
+2026-11-27 12:11:49 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202610: 3,316 rows
+2026-11-27 12:11:50 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202609 (attempt 1 of 3)
+2026-11-27 12:11:50 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202611: 4,472 rows
+2026-11-27 12:11:53 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202610 (attempt 1 of 3)
+2026-11-27 12:11:53 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202609: 4,472 rows
+2026-11-27 12:11:55 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202611 (attempt 1 of 3)
+2026-11-27 12:11:55 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202610: 4,472 rows
+2026-11-27 12:11:56 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202609 (attempt 1 of 3)
+2026-11-27 12:11:56 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202611: 6,428 rows
+2026-11-27 12:11:57 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202610 (attempt 1 of 3)
+2026-11-27 12:11:57 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202609: 1,309 rows
+2026-11-27 12:11:58 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202611 (attempt 1 of 3)
+2026-11-27 12:11:58 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202610: 1,309 rows
+2026-11-27 12:11:58 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202611: 1,309 rows
+2026-11-27 12:12:00 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202609: 6,428 rows
+2026-11-27 12:12:04 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202610: 6,428 rows
+2026-11-27 12:12:08 INFO     __main__: pivot 1 (consumption): combined 18 csvs into run_data_kenya\extracts\2026\11\27\ke_consumption_combined.parquet (53,823 rows)
+2026-11-27 12:12:08 INFO     __main__: === pivot 2 (new elements): 5 groups x 3 months ===
+2026-11-27 12:12:08 INFO     __main__: Requesting P2_Group_1 202609 (attempt 1 of 3)
+2026-11-27 12:12:08 INFO     __main__: Requesting P2_Group_1 202610 (attempt 1 of 3)
+2026-11-27 12:12:08 INFO     __main__: Requesting P2_Group_1 202611 (attempt 1 of 3)
+2026-11-27 12:12:09 INFO     __main__: Requesting P2_Group_2 202609 (attempt 1 of 3)
+2026-11-27 12:12:09 INFO     __main__: P2_Group_1 202611: 1,847 rows
+2026-11-27 12:12:17 INFO     __main__: Requesting P2_Group_2 202610 (attempt 1 of 3)
+2026-11-27 12:12:17 INFO     __main__: P2_Group_1 202609: 1,847 rows
+2026-11-27 12:12:17 INFO     __main__: Requesting P2_Group_2 202611 (attempt 1 of 3)
+2026-11-27 12:12:17 INFO     __main__: P2_Group_1 202610: 1,847 rows
+2026-11-27 12:12:18 INFO     __main__: Requesting P2_Group_3 202609 (attempt 1 of 3)
+2026-11-27 12:12:18 INFO     __main__: P2_Group_2 202611: 5,501 rows
+2026-11-27 12:12:18 INFO     __main__: Requesting P2_Group_3 202610 (attempt 1 of 3)
+2026-11-27 12:12:18 INFO     __main__: P2_Group_2 202609: 5,501 rows
+2026-11-27 12:12:19 INFO     __main__: Requesting P2_Group_3 202611 (attempt 1 of 3)
+2026-11-27 12:12:19 INFO     __main__: P2_Group_2 202610: 5,501 rows
+2026-11-27 12:12:20 INFO     __main__: Requesting P2_Group_4 202609 (attempt 1 of 3)
+2026-11-27 12:12:20 INFO     __main__: P2_Group_3 202609: 6,361 rows
+2026-11-27 12:12:20 INFO     __main__: Requesting P2_Group_4 202610 (attempt 1 of 3)
+2026-11-27 12:12:20 INFO     __main__: P2_Group_3 202611: 6,361 rows
+2026-11-27 12:12:21 INFO     __main__: Requesting P2_Group_4 202611 (attempt 1 of 3)
+2026-11-27 12:12:21 INFO     __main__: P2_Group_3 202610: 6,361 rows
+2026-11-27 12:12:21 INFO     __main__: Requesting P2_Group_5 202609 (attempt 1 of 3)
+2026-11-27 12:12:21 INFO     __main__: P2_Group_4 202609: 2,663 rows
+2026-11-27 12:12:21 INFO     __main__: Requesting P2_Group_5 202610 (attempt 1 of 3)
+2026-11-27 12:12:21 INFO     __main__: P2_Group_4 202611: 2,663 rows
+2026-11-27 12:12:21 INFO     __main__: Requesting P2_Group_5 202611 (attempt 1 of 3)
+2026-11-27 12:12:21 INFO     __main__: P2_Group_5 202609: 1,569 rows
+2026-11-27 12:12:21 INFO     __main__: P2_Group_4 202610: 2,663 rows
+2026-11-27 12:12:22 INFO     __main__: P2_Group_5 202611: 1,569 rows
+2026-11-27 12:12:22 INFO     __main__: P2_Group_5 202610: 1,569 rows
+2026-11-27 12:12:24 INFO     __main__: pivot 2 (new elements): combined 15 csvs into run_data_kenya\extracts\2026\11\27\pivot2\ke_consumption_pivot2_combined.parquet (53,823 rows)
+2026-11-27 12:12:25 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://login.microsoftonline.com/cd9cb8ec-e621-472a-979a-549ab5ba2470/v2.0/.well-known/openid-configuration'
+Request method: 'GET'
+Request headers:
+    'x-ms-client-request-id': 'a92c3279-ea42-11f1-b195-9c65eb2bbc99'
+    'User-Agent': 'azsdk-python-identity/1.27.0 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+No body was attached to the request
+2026-11-27 12:12:25 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 200
+Response headers:
+    'Cache-Control': 'max-age=86400, private'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'P3P': 'REDACTED'
+    'x-ms-request-id': '5afea074-f951-4738-a921-f3847c1deb00'
+    'x-ms-ests-server': 'REDACTED'
+    'x-ms-srs': 'REDACTED'
+    'Content-Security-Policy-Report-Only': 'REDACTED'
+    'X-XSS-Protection': 'REDACTED'
+    'Set-Cookie': 'REDACTED'
+    'Date': 'Fri, 27 Nov 2026 09:12:27 GMT'
+    'Content-Length': '1964'
+2026-11-27 12:12:30 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://login.microsoftonline.com/cd9cb8ec-e621-472a-979a-549ab5ba2470/oauth2/v2.0/token'
+Request method: 'POST'
+Request headers:
+    'Content-Type': 'application/x-www-form-urlencoded'
+    'Accept': 'application/json'
+    'x-client-sku': 'REDACTED'
+    'x-client-ver': 'REDACTED'
+    'x-client-os': 'REDACTED'
+    'x-ms-lib-capability': 'REDACTED'
+    'client-request-id': 'REDACTED'
+    'x-client-current-telemetry': 'REDACTED'
+    'x-client-last-telemetry': 'REDACTED'
+    'X-AnchorMailbox': 'REDACTED'
+    'x-ms-client-request-id': 'ac1924ad-ea42-11f1-8362-9c65eb2bbc99'
+    'User-Agent': 'azsdk-python-identity/1.27.0 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+A body is sent with the request
+2026-11-27 12:12:30 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 200
+Response headers:
+    'Cache-Control': 'no-store, no-cache'
+    'Pragma': 'no-cache'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-clientdata': 'REDACTED'
+    'P3P': 'REDACTED'
+    'client-request-id': 'REDACTED'
+    'x-ms-request-id': 'aa416765-6795-4f92-8a12-2d1463c1fa00'
+    'x-ms-ests-server': 'REDACTED'
+    'x-ms-clitelem': 'REDACTED'
+    'x-ms-srs': 'REDACTED'
+    'Content-Security-Policy-Report-Only': 'REDACTED'
+    'X-XSS-Protection': 'REDACTED'
+    'Set-Cookie': 'REDACTED'
+    'Date': 'Fri, 27 Nov 2026 09:12:31 GMT'
+    'Content-Length': '7002'
+2026-11-27 12:12:30 INFO     azure.identity._internal.interactive: InteractiveBrowserCredential.get_token_info succeeded
+2026-11-27 12:12:30 INFO     azure.identity._credentials.chained: ChainedTokenCredential acquired a token from InteractiveBrowserCredential
+2026-11-27 12:12:30 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://onelake.dfs.fabric.microsoft.com/disc_dev_workspace/disc_dev_lakehouse.Lakehouse/Files/supply_data/raw/kenya/2026/09-11?resource=REDACTED'
+Request method: 'PUT'
+Request headers:
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/json'
+    'User-Agent': 'azsdk-python-storage-dfs/12.26.1 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': 'a928d28e-ea42-11f1-a284-9c65eb2bbc99'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-11-27 12:12:33 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 201
+Response headers:
+    'Content-Length': '0'
+    'Date': 'Fri, 27 Nov 2026 09:12:34 GMT'
+    'Server': 'Windows-Azure-HDFS/1.0, Microsoft-HTTPAPI/2.0'
+    'Access-Control-Allow-Headers': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Expose-Headers': 'REDACTED'
+    'ETag': '"0x8DF4C6693BBDA78"'
+    'Last-Modified': 'Fri, 27 Nov 2026 09:12:35 GMT'
+    'x-ms-request-server-encrypted': 'REDACTED'
+    'x-ms-request-id': '282e259d-e01f-0050-544f-7e95a3000000'
+    'x-ms-version': 'REDACTED'
+    'x-ms-client-request-id': 'a928d28e-ea42-11f1-a284-9c65eb2bbc99'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-root-activity-id': 'REDACTED'
+2026-11-27 12:12:33 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://onelake.blob.fabric.microsoft.com/disc_dev_workspace/disc_dev_lakehouse.Lakehouse/Files/supply_data/raw/kenya/2026/09-11/ke_consumption_combined.parquet'
+Request method: 'HEAD'
+Request headers:
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/xml'
+    'User-Agent': 'azsdk-python-storage-dfs/12.26.1 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': 'ae4f8ae5-ea42-11f1-95a8-9c65eb2bbc99'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-11-27 12:12:37 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 200
+Response headers:
+    'Content-Length': '1908395'
+    'Content-Type': 'application/octet-stream'
+    'Date': 'Fri, 27 Nov 2026 09:12:38 GMT'
+    'Server': 'Windows-Azure-Blob/1.0, Microsoft-HTTPAPI/2.0'
+    'Accept-Ranges': 'REDACTED'
+    'Access-Control-Allow-Headers': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Expose-Headers': 'REDACTED'
+    'ETag': '"0x8DF3E4B6B50362C"'
+    'Last-Modified': 'Mon, 09 Nov 2026 10:22:55 GMT'
+    'x-ms-request-id': '0fc5b29c-a01e-006e-624f-7e02dc000000'
+    'x-ms-client-request-id': 'ae4f8ae5-ea42-11f1-95a8-9c65eb2bbc99'
+    'x-ms-version': 'REDACTED'
+    'x-ms-resource-type': 'REDACTED'
+    'x-ms-creation-time': 'REDACTED'
+    'x-ms-lease-status': 'REDACTED'
+    'x-ms-lease-state': 'REDACTED'
+    'x-ms-blob-type': 'REDACTED'
+    'x-ms-server-encrypted': 'REDACTED'
+    'x-ms-access-tier': 'REDACTED'
+    'x-ms-access-tier-inferred': 'REDACTED'
+    'x-ms-owner': 'REDACTED'
+    'x-ms-group': 'REDACTED'
+    'x-ms-permissions': 'REDACTED'
+    'x-ms-acl': 'REDACTED'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-root-activity-id': 'REDACTED'
+2026-11-27 12:12:37 INFO     lmis_pipeline.fabric_upload: Uploading ke_consumption_combined.parquet (2,033,674 bytes) to Files/supply_data/raw/kenya/2026/09-11/ke_consumption_combined.parquet
+2026-11-27 12:12:37 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://onelake.dfs.fabric.microsoft.com/disc_dev_workspace/disc_dev_lakehouse.Lakehouse/Files/supply_data/raw/kenya/2026/09-11/ke_consumption_combined.parquet?resource=REDACTED'
+Request method: 'PUT'
+Request headers:
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/json'
+    'User-Agent': 'azsdk-python-storage-dfs/12.26.1 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': 'b040e9fb-ea42-11f1-9fb0-9c65eb2bbc99'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-11-27 12:12:37 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 201
+Response headers:
+    'Content-Length': '0'
+    'Date': 'Fri, 27 Nov 2026 09:12:38 GMT'
+    'Server': 'Windows-Azure-HDFS/1.0, Microsoft-HTTPAPI/2.0'
+    'Access-Control-Allow-Headers': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Expose-Headers': 'REDACTED'
+    'ETag': '"0x8DF4C6695ED3E84"'
+    'Last-Modified': 'Fri, 27 Nov 2026 09:12:39 GMT'
+    'x-ms-request-server-encrypted': 'REDACTED'
+    'x-ms-request-id': '282e270b-e01f-0050-3c4f-7e95a3000000'
+    'x-ms-version': 'REDACTED'
+    'x-ms-client-request-id': 'b040e9fb-ea42-11f1-9fb0-9c65eb2bbc99'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-root-activity-id': 'REDACTED'
+2026-11-27 12:12:37 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://onelake.dfs.fabric.microsoft.com/disc_dev_workspace/disc_dev_lakehouse.Lakehouse/Files/supply_data/raw/kenya/2026/09-11/ke_consumption_combined.parquet?action=REDACTED&position=REDACTED'
+Request method: 'PATCH'
+Request headers:
+    'Content-Length': '2033674'
+    'x-ms-version': 'REDACTED'
+    'Content-Type': 'application/json'
+    'Accept': 'application/json'
+    'User-Agent': 'azsdk-python-storage-dfs/12.26.1 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': 'b082630b-ea42-11f1-9552-9c65eb2bbc99'
+    'Authorization': 'REDACTED'
+A body is sent with the request
+2026-11-27 12:12:38 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 202
+Response headers:
+    'Content-Length': '0'
+    'Date': 'Fri, 27 Nov 2026 09:12:40 GMT'
+    'Server': 'Windows-Azure-HDFS/1.0, Microsoft-HTTPAPI/2.0'
+    'Access-Control-Allow-Headers': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Expose-Headers': 'REDACTED'
+    'x-ms-request-server-encrypted': 'REDACTED'
+    'x-ms-request-id': '282e2729-e01f-0050-5a4f-7e95a3000000'
+    'x-ms-version': 'REDACTED'
+    'x-ms-client-request-id': 'b082630b-ea42-11f1-9552-9c65eb2bbc99'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-root-activity-id': 'REDACTED'
+2026-11-27 12:12:38 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://onelake.dfs.fabric.microsoft.com/disc_dev_workspace/disc_dev_lakehouse.Lakehouse/Files/supply_data/raw/kenya/2026/09-11/ke_consumption_combined.parquet?action=REDACTED&position=REDACTED&close=REDACTED'
+Request method: 'PATCH'
+Request headers:
+    'If-Match': '"0x8DF4C6695ED3E84"'
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/json'
+    'User-Agent': 'azsdk-python-storage-dfs/12.26.1 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': 'b16081ed-ea42-11f1-b63f-9c65eb2bbc99'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-11-27 12:12:39 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 200
+Response headers:
+    'Content-Length': '0'
+    'Date': 'Fri, 27 Nov 2026 09:12:40 GMT'
+    'Server': 'Windows-Azure-HDFS/1.0, Microsoft-HTTPAPI/2.0'
+    'Access-Control-Allow-Headers': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Expose-Headers': 'REDACTED'
+    'ETag': '"0x8DF4C669704E080"'
+    'Last-Modified': 'Fri, 27 Nov 2026 09:12:41 GMT'
+    'x-ms-request-server-encrypted': 'REDACTED'
+    'x-ms-request-id': '282e27c3-e01f-0050-724f-7e95a3000000'
+    'x-ms-version': 'REDACTED'
+    'x-ms-client-request-id': 'b16081ed-ea42-11f1-b63f-9c65eb2bbc99'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-root-activity-id': 'REDACTED'
+2026-11-27 12:12:39 INFO     lmis_pipeline.fabric_upload: Uploaded Files/supply_data/raw/kenya/2026/09-11/ke_consumption_combined.parquet
+2026-11-27 12:12:39 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://onelake.dfs.fabric.microsoft.com/disc_dev_workspace/disc_dev_lakehouse.Lakehouse/Files/supply_data/raw/kenya/2026/09-11?resource=REDACTED'
+Request method: 'PUT'
+Request headers:
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/json'
+    'User-Agent': 'azsdk-python-storage-dfs/12.26.1 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': 'b190a45c-ea42-11f1-8cc3-9c65eb2bbc99'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-11-27 12:12:39 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 201
+Response headers:
+    'Content-Length': '0'
+    'Date': 'Fri, 27 Nov 2026 09:12:40 GMT'
+    'Server': 'Windows-Azure-HDFS/1.0, Microsoft-HTTPAPI/2.0'
+    'Access-Control-Allow-Headers': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Expose-Headers': 'REDACTED'
+    'ETag': '"0x8DF4C6697324298"'
+    'Last-Modified': 'Fri, 27 Nov 2026 09:12:41 GMT'
+    'x-ms-request-server-encrypted': 'REDACTED'
+    'x-ms-request-id': '282e27e1-e01f-0050-104f-7e95a3000000'
+    'x-ms-version': 'REDACTED'
+    'x-ms-client-request-id': 'b190a45c-ea42-11f1-8cc3-9c65eb2bbc99'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-root-activity-id': 'REDACTED'
+2026-11-27 12:12:39 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://onelake.blob.fabric.microsoft.com/disc_dev_workspace/disc_dev_lakehouse.Lakehouse/Files/supply_data/raw/kenya/2026/09-11/ke_consumption_pivot2_combined.parquet'
+Request method: 'HEAD'
+Request headers:
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/xml'
+    'User-Agent': 'azsdk-python-storage-dfs/12.26.1 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': 'b1be11f5-ea42-11f1-b458-9c65eb2bbc99'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-11-27 12:12:39 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 200
+Response headers:
+    'Content-Length': '1522793'
+    'Content-Type': 'application/octet-stream'
+    'Date': 'Fri, 27 Nov 2026 09:12:41 GMT'
+    'Server': 'Windows-Azure-Blob/1.0, Microsoft-HTTPAPI/2.0'
+    'Accept-Ranges': 'REDACTED'
+    'Access-Control-Allow-Headers': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Expose-Headers': 'REDACTED'
+    'ETag': '"0x8DF3E4B6C00A498"'
+    'Last-Modified': 'Mon, 09 Nov 2026 10:22:56 GMT'
+    'x-ms-request-id': '0fc5bb53-a01e-006e-444f-7e02dc000000'
+    'x-ms-client-request-id': 'b1be11f5-ea42-11f1-b458-9c65eb2bbc99'
+    'x-ms-version': 'REDACTED'
+    'x-ms-resource-type': 'REDACTED'
+    'x-ms-creation-time': 'REDACTED'
+    'x-ms-lease-status': 'REDACTED'
+    'x-ms-lease-state': 'REDACTED'
+    'x-ms-blob-type': 'REDACTED'
+    'x-ms-server-encrypted': 'REDACTED'
+    'x-ms-access-tier': 'REDACTED'
+    'x-ms-access-tier-inferred': 'REDACTED'
+    'x-ms-owner': 'REDACTED'
+    'x-ms-group': 'REDACTED'
+    'x-ms-permissions': 'REDACTED'
+    'x-ms-acl': 'REDACTED'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-root-activity-id': 'REDACTED'
+2026-11-27 12:12:39 INFO     lmis_pipeline.fabric_upload: Uploading ke_consumption_pivot2_combined.parquet (1,546,198 bytes) to Files/supply_data/raw/kenya/2026/09-11/ke_consumption_pivot2_combined.parquet
+2026-11-27 12:12:39 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://onelake.dfs.fabric.microsoft.com/disc_dev_workspace/disc_dev_lakehouse.Lakehouse/Files/supply_data/raw/kenya/2026/09-11/ke_consumption_pivot2_combined.parquet?resource=REDACTED'
+Request method: 'PUT'
+Request headers:
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/json'
+    'User-Agent': 'azsdk-python-storage-dfs/12.26.1 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': 'b1ed4790-ea42-11f1-8d1d-9c65eb2bbc99'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-11-27 12:12:40 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 201
+Response headers:
+    'Content-Length': '0'
+    'Date': 'Fri, 27 Nov 2026 09:12:41 GMT'
+    'Server': 'Windows-Azure-HDFS/1.0, Microsoft-HTTPAPI/2.0'
+    'Access-Control-Allow-Headers': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Expose-Headers': 'REDACTED'
+    'ETag': '"0x8DF4C66979072CC"'
+    'Last-Modified': 'Fri, 27 Nov 2026 09:12:42 GMT'
+    'x-ms-request-server-encrypted': 'REDACTED'
+    'x-ms-request-id': '282e283f-e01f-0050-6b4f-7e95a3000000'
+    'x-ms-version': 'REDACTED'
+    'x-ms-client-request-id': 'b1ed4790-ea42-11f1-8d1d-9c65eb2bbc99'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-root-activity-id': 'REDACTED'
+2026-11-27 12:12:40 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://onelake.dfs.fabric.microsoft.com/disc_dev_workspace/disc_dev_lakehouse.Lakehouse/Files/supply_data/raw/kenya/2026/09-11/ke_consumption_pivot2_combined.parquet?action=REDACTED&position=REDACTED'
+Request method: 'PATCH'
+Request headers:
+    'Content-Length': '1546198'
+    'x-ms-version': 'REDACTED'
+    'Content-Type': 'application/json'
+    'Accept': 'application/json'
+    'User-Agent': 'azsdk-python-storage-dfs/12.26.1 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': 'b21c4163-ea42-11f1-b073-9c65eb2bbc99'
+    'Authorization': 'REDACTED'
+A body is sent with the request
+2026-11-27 12:12:40 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 202
+Response headers:
+    'Content-Length': '0'
+    'Date': 'Fri, 27 Nov 2026 09:12:41 GMT'
+    'Server': 'Windows-Azure-HDFS/1.0, Microsoft-HTTPAPI/2.0'
+    'Access-Control-Allow-Headers': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Expose-Headers': 'REDACTED'
+    'x-ms-request-server-encrypted': 'REDACTED'
+    'x-ms-request-id': '282e2869-e01f-0050-154f-7e95a3000000'
+    'x-ms-version': 'REDACTED'
+    'x-ms-client-request-id': 'b21c4163-ea42-11f1-b073-9c65eb2bbc99'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-root-activity-id': 'REDACTED'
+2026-11-27 12:12:40 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://onelake.dfs.fabric.microsoft.com/disc_dev_workspace/disc_dev_lakehouse.Lakehouse/Files/supply_data/raw/kenya/2026/09-11/ke_consumption_pivot2_combined.parquet?action=REDACTED&position=REDACTED&close=REDACTED'
+Request method: 'PATCH'
+Request headers:
+    'If-Match': '"0x8DF4C66979072CC"'
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/json'
+    'User-Agent': 'azsdk-python-storage-dfs/12.26.1 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': 'b265fccf-ea42-11f1-8b75-9c65eb2bbc99'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-11-27 12:12:41 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 200
+Response headers:
+    'Content-Length': '0'
+    'Date': 'Fri, 27 Nov 2026 09:12:42 GMT'
+    'Server': 'Windows-Azure-HDFS/1.0, Microsoft-HTTPAPI/2.0'
+    'Access-Control-Allow-Headers': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Expose-Headers': 'REDACTED'
+    'ETag': '"0x8DF4C66980A00F4"'
+    'Last-Modified': 'Fri, 27 Nov 2026 09:12:43 GMT'
+    'x-ms-request-server-encrypted': 'REDACTED'
+    'x-ms-request-id': '282e2894-e01f-0050-3f4f-7e95a3000000'
+    'x-ms-version': 'REDACTED'
+    'x-ms-client-request-id': 'b265fccf-ea42-11f1-8b75-9c65eb2bbc99'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-root-activity-id': 'REDACTED'
+2026-11-27 12:12:41 INFO     lmis_pipeline.fabric_upload: Uploaded Files/supply_data/raw/kenya/2026/09-11/ke_consumption_pivot2_combined.parquet

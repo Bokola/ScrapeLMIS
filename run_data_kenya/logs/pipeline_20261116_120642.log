@@ -1,0 +1,541 @@
+2026-11-16 12:06:42 INFO     __main__: Logging this run to run_data_kenya\logs\pipeline_20261116_120642.log
+2026-11-16 12:06:42 INFO     __main__: The backfill folders keep their fixed names whatever month it starts from
+2026-11-16 12:06:42 INFO     __main__: Periods: 202601, 202602, 202603, 202604, 202605, 202606, 202607, 202608, 202609, 202610, 202611
+2026-11-16 12:06:42 INFO     __main__: Pivots: 1, 2 (backfill)
+2026-11-16 12:06:42 INFO     __main__: === pivot 1 (consumption): 6 groups x 11 months ===
+2026-11-16 12:06:42 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202601 (attempt 1 of 3)
+2026-11-16 12:06:42 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202603 (attempt 1 of 3)
+2026-11-16 12:06:42 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202602 (attempt 1 of 3)
+2026-11-16 12:07:08 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202604 (attempt 1 of 3)
+2026-11-16 12:07:08 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202603: 1,185 rows
+2026-11-16 12:07:08 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202605 (attempt 1 of 3)
+2026-11-16 12:07:08 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202601: 1,185 rows
+2026-11-16 12:07:08 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202606 (attempt 1 of 3)
+2026-11-16 12:07:08 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202602: 1,185 rows
+2026-11-16 12:07:09 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202607 (attempt 1 of 3)
+2026-11-16 12:07:09 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202604: 1,185 rows
+2026-11-16 12:07:09 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202608 (attempt 1 of 3)
+2026-11-16 12:07:09 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202605: 1,185 rows
+2026-11-16 12:07:09 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202609 (attempt 1 of 3)
+2026-11-16 12:07:09 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202606: 1,185 rows
+2026-11-16 12:07:10 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202610 (attempt 1 of 3)
+2026-11-16 12:07:10 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202608: 1,185 rows
+2026-11-16 12:07:10 INFO     __main__: Requesting Bungoma_Busia_Bomet_Baringo 202611 (attempt 1 of 3)
+2026-11-16 12:07:10 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202607: 1,185 rows
+2026-11-16 12:07:10 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202601 (attempt 1 of 3)
+2026-11-16 12:07:10 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202609: 1,185 rows
+2026-11-16 12:07:11 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202602 (attempt 1 of 3)
+2026-11-16 12:07:11 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202611: 1,185 rows
+2026-11-16 12:07:11 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202603 (attempt 1 of 3)
+2026-11-16 12:07:11 INFO     __main__: Bungoma_Busia_Bomet_Baringo 202610: 1,185 rows
+2026-11-16 12:07:12 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202604 (attempt 1 of 3)
+2026-11-16 12:07:12 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202601: 1,230 rows
+2026-11-16 12:07:12 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202605 (attempt 1 of 3)
+2026-11-16 12:07:12 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202602: 1,230 rows
+2026-11-16 12:07:13 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202606 (attempt 1 of 3)
+2026-11-16 12:07:13 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202603: 1,230 rows
+2026-11-16 12:07:13 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202607 (attempt 1 of 3)
+2026-11-16 12:07:13 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202604: 1,230 rows
+2026-11-16 12:07:13 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202608 (attempt 1 of 3)
+2026-11-16 12:07:13 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202605: 1,230 rows
+2026-11-16 12:07:14 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202609 (attempt 1 of 3)
+2026-11-16 12:07:14 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202607: 1,230 rows
+2026-11-16 12:07:14 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202610 (attempt 1 of 3)
+2026-11-16 12:07:14 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202606: 1,230 rows
+2026-11-16 12:07:14 INFO     __main__: Requesting Elgeyo_Embu_Garissa_Homabay_Isiolo 202611 (attempt 1 of 3)
+2026-11-16 12:07:14 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202608: 1,230 rows
+2026-11-16 12:07:15 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202601 (attempt 1 of 3)
+2026-11-16 12:07:15 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202611: 1,230 rows
+2026-11-16 12:07:15 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202602 (attempt 1 of 3)
+2026-11-16 12:07:15 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202609: 1,230 rows
+2026-11-16 12:07:15 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202603 (attempt 1 of 3)
+2026-11-16 12:07:15 INFO     __main__: Elgeyo_Embu_Garissa_Homabay_Isiolo 202610: 1,230 rows
+2026-11-16 12:07:18 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202604 (attempt 1 of 3)
+2026-11-16 12:07:18 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202601: 3,316 rows
+2026-11-16 12:07:19 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202605 (attempt 1 of 3)
+2026-11-16 12:07:19 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202602: 3,316 rows
+2026-11-16 12:07:19 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202606 (attempt 1 of 3)
+2026-11-16 12:07:19 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202603: 3,316 rows
+2026-11-16 12:07:22 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202607 (attempt 1 of 3)
+2026-11-16 12:07:22 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202604: 3,316 rows
+2026-11-16 12:07:22 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202608 (attempt 1 of 3)
+2026-11-16 12:07:22 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202605: 3,316 rows
+2026-11-16 12:07:22 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202609 (attempt 1 of 3)
+2026-11-16 12:07:22 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202606: 3,316 rows
+2026-11-16 12:07:24 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202610 (attempt 1 of 3)
+2026-11-16 12:07:24 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202607: 3,316 rows
+2026-11-16 12:07:25 INFO     __main__: Requesting Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202611 (attempt 1 of 3)
+2026-11-16 12:07:25 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202608: 3,316 rows
+2026-11-16 12:07:25 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202601 (attempt 1 of 3)
+2026-11-16 12:07:25 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202609: 3,316 rows
+2026-11-16 12:07:25 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202602 (attempt 1 of 3)
+2026-11-16 12:07:25 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202611: 3,316 rows
+2026-11-16 12:07:27 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202603 (attempt 1 of 3)
+2026-11-16 12:07:27 INFO     __main__: Kakamega_Kericho_Kiambu_Kilifi_Kirinyaga_Kisii_Kajiado 202610: 3,316 rows
+2026-11-16 12:07:32 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202604 (attempt 1 of 3)
+2026-11-16 12:07:32 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202601: 4,472 rows
+2026-11-16 12:07:33 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202605 (attempt 1 of 3)
+2026-11-16 12:07:33 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202602: 4,472 rows
+2026-11-16 12:07:35 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202606 (attempt 1 of 3)
+2026-11-16 12:07:35 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202603: 4,472 rows
+2026-11-16 12:07:39 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202607 (attempt 1 of 3)
+2026-11-16 12:07:39 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202605: 4,472 rows
+2026-11-16 12:07:39 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202608 (attempt 1 of 3)
+2026-11-16 12:07:39 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202604: 4,472 rows
+2026-11-16 12:07:41 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202609 (attempt 1 of 3)
+2026-11-16 12:07:41 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202606: 4,472 rows
+2026-11-16 12:07:44 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202610 (attempt 1 of 3)
+2026-11-16 12:07:44 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202608: 4,472 rows
+2026-11-16 12:07:45 INFO     __main__: Requesting Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202611 (attempt 1 of 3)
+2026-11-16 12:07:45 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202607: 4,472 rows
+2026-11-16 12:07:46 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202601 (attempt 1 of 3)
+2026-11-16 12:07:46 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202609: 4,472 rows
+2026-11-16 12:07:46 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202602 (attempt 1 of 3)
+2026-11-16 12:07:46 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202611: 4,472 rows
+2026-11-16 12:07:49 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202603 (attempt 1 of 3)
+2026-11-16 12:07:49 INFO     __main__: Kisumu_Kitui_Kwale_Laikipia_Lamu_Machakos_Mandera_Marsabit_Meru 202610: 4,472 rows
+2026-11-16 12:07:59 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202604 (attempt 1 of 3)
+2026-11-16 12:07:59 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202601: 6,428 rows
+2026-11-16 12:08:01 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202605 (attempt 1 of 3)
+2026-11-16 12:08:01 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202602: 6,428 rows
+2026-11-16 12:08:01 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202606 (attempt 1 of 3)
+2026-11-16 12:08:01 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202603: 6,428 rows
+2026-11-16 12:08:11 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202607 (attempt 1 of 3)
+2026-11-16 12:08:11 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202604: 6,428 rows
+2026-11-16 12:08:15 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202608 (attempt 1 of 3)
+2026-11-16 12:08:15 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202606: 6,428 rows
+2026-11-16 12:08:15 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202609 (attempt 1 of 3)
+2026-11-16 12:08:15 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202605: 6,428 rows
+2026-11-16 12:08:20 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202610 (attempt 1 of 3)
+2026-11-16 12:08:20 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202607: 6,428 rows
+2026-11-16 12:08:25 INFO     __main__: Requesting Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202611 (attempt 1 of 3)
+2026-11-16 12:08:25 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202608: 6,428 rows
+2026-11-16 12:08:25 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202601 (attempt 1 of 3)
+2026-11-16 12:08:25 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202609: 6,428 rows
+2026-11-16 12:08:26 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202602 (attempt 1 of 3)
+2026-11-16 12:08:26 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202611: 6,428 rows
+2026-11-16 12:08:27 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202603 (attempt 1 of 3)
+2026-11-16 12:08:27 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202601: 1,309 rows
+2026-11-16 12:08:27 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202604 (attempt 1 of 3)
+2026-11-16 12:08:27 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202602: 1,309 rows
+2026-11-16 12:08:28 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202605 (attempt 1 of 3)
+2026-11-16 12:08:28 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202603: 1,309 rows
+2026-11-16 12:08:29 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202606 (attempt 1 of 3)
+2026-11-16 12:08:29 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202604: 1,309 rows
+2026-11-16 12:08:29 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202607 (attempt 1 of 3)
+2026-11-16 12:08:29 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202605: 1,309 rows
+2026-11-16 12:08:30 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202608 (attempt 1 of 3)
+2026-11-16 12:08:30 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202606: 1,309 rows
+2026-11-16 12:08:30 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202609 (attempt 1 of 3)
+2026-11-16 12:08:30 INFO     __main__: Nairobi_Nakuru_Samburu_Siaya_Taita_Tana_TharakaNithi_Transzoia_Migori_Mombasa_Muranga 202610: 6,428 rows
+2026-11-16 12:08:31 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202610 (attempt 1 of 3)
+2026-11-16 12:08:31 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202607: 1,309 rows
+2026-11-16 12:08:31 INFO     __main__: Requesting Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202611 (attempt 1 of 3)
+2026-11-16 12:08:31 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202608: 1,309 rows
+2026-11-16 12:08:31 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202611: 1,309 rows
+2026-11-16 12:08:31 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202609: 1,309 rows
+2026-11-16 12:08:32 INFO     __main__: Turkana_UasinGishu_Vihiga_Wajir_WestPokot 202610: 1,309 rows
+2026-11-16 12:08:38 INFO     __main__: pivot 1 (consumption): combined 66 csvs into run_data_kenya\extracts\2026\11\16\ke_consumption_combined.parquet (197,340 rows)
+2026-11-16 12:08:38 INFO     __main__: === pivot 2 (new elements): 5 groups x 11 months ===
+2026-11-16 12:08:38 INFO     __main__: Requesting P2_Group_1 202601 (attempt 1 of 3)
+2026-11-16 12:08:38 INFO     __main__: Requesting P2_Group_1 202602 (attempt 1 of 3)
+2026-11-16 12:08:38 INFO     __main__: Requesting P2_Group_1 202603 (attempt 1 of 3)
+2026-11-16 12:08:44 INFO     __main__: Requesting P2_Group_1 202604 (attempt 1 of 3)
+2026-11-16 12:08:44 INFO     __main__: P2_Group_1 202602: 1,846 rows
+2026-11-16 12:08:44 INFO     __main__: Requesting P2_Group_1 202605 (attempt 1 of 3)
+2026-11-16 12:08:44 INFO     __main__: P2_Group_1 202603: 1,846 rows
+2026-11-16 12:08:44 INFO     __main__: Requesting P2_Group_1 202606 (attempt 1 of 3)
+2026-11-16 12:08:44 INFO     __main__: P2_Group_1 202601: 1,846 rows
+2026-11-16 12:08:45 INFO     __main__: Requesting P2_Group_1 202607 (attempt 1 of 3)
+2026-11-16 12:08:45 INFO     __main__: P2_Group_1 202605: 1,846 rows
+2026-11-16 12:08:45 INFO     __main__: Requesting P2_Group_1 202608 (attempt 1 of 3)
+2026-11-16 12:08:45 INFO     __main__: P2_Group_1 202604: 1,846 rows
+2026-11-16 12:08:45 INFO     __main__: Requesting P2_Group_1 202609 (attempt 1 of 3)
+2026-11-16 12:08:45 INFO     __main__: P2_Group_1 202606: 1,846 rows
+2026-11-16 12:08:46 INFO     __main__: Requesting P2_Group_1 202610 (attempt 1 of 3)
+2026-11-16 12:08:46 INFO     __main__: Requesting P2_Group_1 202611 (attempt 1 of 3)
+2026-11-16 12:08:46 INFO     __main__: P2_Group_1 202607: 1,846 rows
+2026-11-16 12:08:46 INFO     __main__: P2_Group_1 202608: 1,846 rows
+2026-11-16 12:08:46 INFO     __main__: Requesting P2_Group_2 202601 (attempt 1 of 3)
+2026-11-16 12:08:46 INFO     __main__: P2_Group_1 202609: 1,846 rows
+2026-11-16 12:08:46 INFO     __main__: Requesting P2_Group_2 202602 (attempt 1 of 3)
+2026-11-16 12:08:46 INFO     __main__: P2_Group_1 202611: 1,846 rows
+2026-11-16 12:08:46 INFO     __main__: Requesting P2_Group_2 202603 (attempt 1 of 3)
+2026-11-16 12:08:46 INFO     __main__: P2_Group_1 202610: 1,846 rows
+2026-11-16 12:08:48 INFO     __main__: Requesting P2_Group_2 202604 (attempt 1 of 3)
+2026-11-16 12:08:48 INFO     __main__: P2_Group_2 202601: 5,501 rows
+2026-11-16 12:08:48 INFO     __main__: Requesting P2_Group_2 202605 (attempt 1 of 3)
+2026-11-16 12:08:48 INFO     __main__: P2_Group_2 202602: 5,501 rows
+2026-11-16 12:08:49 INFO     __main__: Requesting P2_Group_2 202606 (attempt 1 of 3)
+2026-11-16 12:08:49 INFO     __main__: P2_Group_2 202603: 5,501 rows
+2026-11-16 12:08:50 INFO     __main__: Requesting P2_Group_2 202607 (attempt 1 of 3)
+2026-11-16 12:08:50 INFO     __main__: P2_Group_2 202604: 5,501 rows
+2026-11-16 12:08:50 INFO     __main__: Requesting P2_Group_2 202608 (attempt 1 of 3)
+2026-11-16 12:08:50 INFO     __main__: P2_Group_2 202605: 5,501 rows
+2026-11-16 12:08:51 INFO     __main__: Requesting P2_Group_2 202609 (attempt 1 of 3)
+2026-11-16 12:08:51 INFO     __main__: P2_Group_2 202606: 5,501 rows
+2026-11-16 12:08:52 INFO     __main__: Requesting P2_Group_2 202610 (attempt 1 of 3)
+2026-11-16 12:08:52 INFO     __main__: P2_Group_2 202607: 5,501 rows
+2026-11-16 12:08:53 INFO     __main__: Requesting P2_Group_2 202611 (attempt 1 of 3)
+2026-11-16 12:08:53 INFO     __main__: P2_Group_2 202608: 5,501 rows
+2026-11-16 12:08:53 INFO     __main__: Requesting P2_Group_3 202601 (attempt 1 of 3)
+2026-11-16 12:08:53 INFO     __main__: P2_Group_2 202609: 5,501 rows
+2026-11-16 12:08:54 INFO     __main__: Requesting P2_Group_3 202602 (attempt 1 of 3)
+2026-11-16 12:08:54 INFO     __main__: P2_Group_2 202611: 5,501 rows
+2026-11-16 12:08:55 INFO     __main__: Requesting P2_Group_3 202603 (attempt 1 of 3)
+2026-11-16 12:08:55 INFO     __main__: P2_Group_2 202610: 5,501 rows
+2026-11-16 12:08:55 INFO     __main__: Requesting P2_Group_3 202604 (attempt 1 of 3)
+2026-11-16 12:08:55 INFO     __main__: P2_Group_3 202601: 6,361 rows
+2026-11-16 12:08:55 INFO     __main__: Requesting P2_Group_3 202605 (attempt 1 of 3)
+2026-11-16 12:08:55 INFO     __main__: P2_Group_3 202602: 6,361 rows
+2026-11-16 12:08:57 INFO     __main__: Requesting P2_Group_3 202606 (attempt 1 of 3)
+2026-11-16 12:08:57 INFO     __main__: P2_Group_3 202603: 6,361 rows
+2026-11-16 12:08:58 INFO     __main__: Requesting P2_Group_3 202607 (attempt 1 of 3)
+2026-11-16 12:08:58 INFO     __main__: P2_Group_3 202604: 6,361 rows
+2026-11-16 12:08:58 INFO     __main__: Requesting P2_Group_3 202608 (attempt 1 of 3)
+2026-11-16 12:08:58 INFO     __main__: P2_Group_3 202605: 6,361 rows
+2026-11-16 12:08:59 INFO     __main__: Requesting P2_Group_3 202609 (attempt 1 of 3)
+2026-11-16 12:08:59 INFO     __main__: P2_Group_3 202606: 6,361 rows
+2026-11-16 12:09:00 INFO     __main__: Requesting P2_Group_3 202610 (attempt 1 of 3)
+2026-11-16 12:09:00 INFO     __main__: P2_Group_3 202607: 6,361 rows
+2026-11-16 12:09:00 INFO     __main__: Requesting P2_Group_3 202611 (attempt 1 of 3)
+2026-11-16 12:09:00 INFO     __main__: P2_Group_3 202608: 6,361 rows
+2026-11-16 12:09:01 INFO     __main__: Requesting P2_Group_4 202601 (attempt 1 of 3)
+2026-11-16 12:09:01 INFO     __main__: P2_Group_3 202611: 6,361 rows
+2026-11-16 12:09:01 INFO     __main__: Requesting P2_Group_4 202602 (attempt 1 of 3)
+2026-11-16 12:09:01 INFO     __main__: P2_Group_3 202609: 6,361 rows
+2026-11-16 12:09:02 INFO     __main__: Requesting P2_Group_4 202603 (attempt 1 of 3)
+2026-11-16 12:09:02 INFO     __main__: P2_Group_4 202601: 2,663 rows
+2026-11-16 12:09:02 INFO     __main__: Requesting P2_Group_4 202604 (attempt 1 of 3)
+2026-11-16 12:09:02 INFO     __main__: P2_Group_3 202610: 6,361 rows
+2026-11-16 12:09:02 INFO     __main__: Requesting P2_Group_4 202605 (attempt 1 of 3)
+2026-11-16 12:09:02 INFO     __main__: P2_Group_4 202602: 2,663 rows
+2026-11-16 12:09:03 INFO     __main__: Requesting P2_Group_4 202606 (attempt 1 of 3)
+2026-11-16 12:09:03 INFO     __main__: P2_Group_4 202603: 2,663 rows
+2026-11-16 12:09:03 INFO     __main__: Requesting P2_Group_4 202607 (attempt 1 of 3)
+2026-11-16 12:09:03 INFO     __main__: P2_Group_4 202604: 2,663 rows
+2026-11-16 12:09:03 INFO     __main__: Requesting P2_Group_4 202608 (attempt 1 of 3)
+2026-11-16 12:09:03 INFO     __main__: P2_Group_4 202605: 2,663 rows
+2026-11-16 12:09:04 INFO     __main__: Requesting P2_Group_4 202609 (attempt 1 of 3)
+2026-11-16 12:09:04 INFO     __main__: P2_Group_4 202606: 2,663 rows
+2026-11-16 12:09:04 INFO     __main__: Requesting P2_Group_4 202610 (attempt 1 of 3)
+2026-11-16 12:09:04 INFO     __main__: P2_Group_4 202607: 2,663 rows
+2026-11-16 12:09:04 INFO     __main__: Requesting P2_Group_4 202611 (attempt 1 of 3)
+2026-11-16 12:09:04 INFO     __main__: P2_Group_4 202608: 2,663 rows
+2026-11-16 12:09:04 INFO     __main__: Requesting P2_Group_5 202601 (attempt 1 of 3)
+2026-11-16 12:09:04 INFO     __main__: P2_Group_4 202611: 2,663 rows
+2026-11-16 12:09:05 INFO     __main__: Requesting P2_Group_5 202602 (attempt 1 of 3)
+2026-11-16 12:09:05 INFO     __main__: P2_Group_4 202609: 2,663 rows
+2026-11-16 12:09:05 INFO     __main__: Requesting P2_Group_5 202603 (attempt 1 of 3)
+2026-11-16 12:09:05 INFO     __main__: P2_Group_4 202610: 2,663 rows
+2026-11-16 12:09:05 INFO     __main__: Requesting P2_Group_5 202604 (attempt 1 of 3)
+2026-11-16 12:09:05 INFO     __main__: P2_Group_5 202601: 1,569 rows
+2026-11-16 12:09:05 INFO     __main__: Requesting P2_Group_5 202605 (attempt 1 of 3)
+2026-11-16 12:09:05 INFO     __main__: P2_Group_5 202602: 1,569 rows
+2026-11-16 12:09:05 INFO     __main__: Requesting P2_Group_5 202606 (attempt 1 of 3)
+2026-11-16 12:09:05 INFO     __main__: P2_Group_5 202603: 1,569 rows
+2026-11-16 12:09:05 INFO     __main__: Requesting P2_Group_5 202607 (attempt 1 of 3)
+2026-11-16 12:09:05 INFO     __main__: P2_Group_5 202604: 1,569 rows
+2026-11-16 12:09:06 INFO     __main__: Requesting P2_Group_5 202608 (attempt 1 of 3)
+2026-11-16 12:09:06 INFO     __main__: P2_Group_5 202605: 1,569 rows
+2026-11-16 12:09:06 INFO     __main__: Requesting P2_Group_5 202609 (attempt 1 of 3)
+2026-11-16 12:09:06 INFO     __main__: P2_Group_5 202606: 1,569 rows
+2026-11-16 12:09:06 INFO     __main__: Requesting P2_Group_5 202610 (attempt 1 of 3)
+2026-11-16 12:09:06 INFO     __main__: P2_Group_5 202607: 1,569 rows
+2026-11-16 12:09:06 INFO     __main__: Requesting P2_Group_5 202611 (attempt 1 of 3)
+2026-11-16 12:09:06 INFO     __main__: P2_Group_5 202609: 1,569 rows
+2026-11-16 12:09:06 INFO     __main__: P2_Group_5 202608: 1,569 rows
+2026-11-16 12:09:06 INFO     __main__: P2_Group_5 202611: 1,569 rows
+2026-11-16 12:09:07 INFO     __main__: P2_Group_5 202610: 1,569 rows
+2026-11-16 12:09:10 INFO     __main__: pivot 2 (new elements): combined 55 csvs into run_data_kenya\extracts\2026\11\16\pivot2\ke_consumption_pivot2_combined.parquet (197,340 rows)
+2026-11-16 12:09:23 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://login.microsoftonline.com/cd9cb8ec-e621-472a-979a-549ab5ba2470/v2.0/.well-known/openid-configuration'
+Request method: 'GET'
+Request headers:
+    'x-ms-client-request-id': '6a1c6a2e-e19d-11f1-afba-cb3caa0bf18d'
+    'User-Agent': 'azsdk-python-identity/1.27.0 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+No body was attached to the request
+2026-11-16 12:09:24 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 200
+Response headers:
+    'Cache-Control': 'max-age=86400, private'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'P3P': 'REDACTED'
+    'x-ms-request-id': 'eabf04df-1781-4ffd-b48d-4334f431c800'
+    'x-ms-ests-server': 'REDACTED'
+    'x-ms-srs': 'REDACTED'
+    'Content-Security-Policy-Report-Only': 'REDACTED'
+    'X-XSS-Protection': 'REDACTED'
+    'Set-Cookie': 'REDACTED'
+    'Date': 'Mon, 16 Nov 2026 09:09:24 GMT'
+    'Content-Length': '1964'
+2026-11-16 12:09:53 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://login.microsoftonline.com/cd9cb8ec-e621-472a-979a-549ab5ba2470/oauth2/v2.0/token'
+Request method: 'POST'
+Request headers:
+    'Content-Type': 'application/x-www-form-urlencoded'
+    'Accept': 'application/json'
+    'x-client-sku': 'REDACTED'
+    'x-client-ver': 'REDACTED'
+    'x-client-os': 'REDACTED'
+    'x-ms-lib-capability': 'REDACTED'
+    'client-request-id': 'REDACTED'
+    'x-client-current-telemetry': 'REDACTED'
+    'x-client-last-telemetry': 'REDACTED'
+    'X-AnchorMailbox': 'REDACTED'
+    'x-ms-client-request-id': '7c42cd9c-e19d-11f1-8031-cb3caa0bf18d'
+    'User-Agent': 'azsdk-python-identity/1.27.0 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+A body is sent with the request
+2026-11-16 12:09:54 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 200
+Response headers:
+    'Cache-Control': 'no-store, no-cache'
+    'Pragma': 'no-cache'
+    'Content-Type': 'application/json; charset=utf-8'
+    'Expires': '-1'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-clientdata': 'REDACTED'
+    'P3P': 'REDACTED'
+    'client-request-id': 'REDACTED'
+    'x-ms-request-id': 'eabf04df-1781-4ffd-b48d-4334d136c800'
+    'x-ms-ests-server': 'REDACTED'
+    'x-ms-clitelem': 'REDACTED'
+    'x-ms-srs': 'REDACTED'
+    'Content-Security-Policy-Report-Only': 'REDACTED'
+    'X-XSS-Protection': 'REDACTED'
+    'Set-Cookie': 'REDACTED'
+    'Date': 'Mon, 16 Nov 2026 09:09:53 GMT'
+    'Content-Length': '7022'
+2026-11-16 12:09:54 INFO     azure.identity._internal.interactive: InteractiveBrowserCredential.get_token_info succeeded
+2026-11-16 12:09:54 INFO     azure.identity._credentials.chained: ChainedTokenCredential acquired a token from InteractiveBrowserCredential
+2026-11-16 12:09:54 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://onelake.dfs.fabric.microsoft.com/disc_dev_workspace/disc_dev_lakehouse.Lakehouse/Files/supply_data/raw/kenya/historical_backfill?resource=REDACTED'
+Request method: 'PUT'
+Request headers:
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/json'
+    'User-Agent': 'azsdk-python-storage-dfs/12.26.1 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': '6a176950-e19d-11f1-ab50-cb3caa0bf18d'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-11-16 12:09:57 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 201
+Response headers:
+    'Content-Length': '0'
+    'Date': 'Mon, 16 Nov 2026 09:09:57 GMT'
+    'Server': 'Windows-Azure-HDFS/1.0, Microsoft-HTTPAPI/2.0'
+    'Access-Control-Allow-Headers': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Expose-Headers': 'REDACTED'
+    'ETag': '"0x8DF43C162B145A0"'
+    'Last-Modified': 'Mon, 16 Nov 2026 09:09:57 GMT'
+    'x-ms-request-server-encrypted': 'REDACTED'
+    'x-ms-request-id': '14b8cff5-401f-0066-4eaa-7518d3000000'
+    'x-ms-version': 'REDACTED'
+    'x-ms-client-request-id': '6a176950-e19d-11f1-ab50-cb3caa0bf18d'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-root-activity-id': 'REDACTED'
+2026-11-16 12:09:57 INFO     __main__: Uploading ke_consumption_combined.parquet (5,749,057 bytes) to Files/supply_data/raw/kenya/historical_backfill
+2026-11-16 12:09:57 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://onelake.dfs.fabric.microsoft.com/disc_dev_workspace/disc_dev_lakehouse.Lakehouse/Files/supply_data/raw/kenya/historical_backfill/ke_consumption_combined.parquet?resource=REDACTED'
+Request method: 'PUT'
+Request headers:
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/json'
+    'User-Agent': 'azsdk-python-storage-dfs/12.26.1 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': '7eb6ca10-e19d-11f1-b7ea-cb3caa0bf18d'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-11-16 12:09:57 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 201
+Response headers:
+    'Content-Length': '0'
+    'Date': 'Mon, 16 Nov 2026 09:09:57 GMT'
+    'Server': 'Windows-Azure-HDFS/1.0, Microsoft-HTTPAPI/2.0'
+    'Access-Control-Allow-Headers': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Expose-Headers': 'REDACTED'
+    'ETag': '"0x8DF43C162EB2A94"'
+    'Last-Modified': 'Mon, 16 Nov 2026 09:09:57 GMT'
+    'x-ms-request-server-encrypted': 'REDACTED'
+    'x-ms-request-id': '14b8cffa-401f-0066-51aa-7518d3000000'
+    'x-ms-version': 'REDACTED'
+    'x-ms-client-request-id': '7eb6ca10-e19d-11f1-b7ea-cb3caa0bf18d'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-root-activity-id': 'REDACTED'
+2026-11-16 12:09:58 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://onelake.dfs.fabric.microsoft.com/disc_dev_workspace/disc_dev_lakehouse.Lakehouse/Files/supply_data/raw/kenya/historical_backfill/ke_consumption_combined.parquet?action=REDACTED&position=REDACTED'
+Request method: 'PATCH'
+Request headers:
+    'Content-Length': '5749057'
+    'x-ms-version': 'REDACTED'
+    'Content-Type': 'application/json'
+    'Accept': 'application/json'
+    'User-Agent': 'azsdk-python-storage-dfs/12.26.1 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': '7ee23417-e19d-11f1-8f71-cb3caa0bf18d'
+    'Authorization': 'REDACTED'
+A body is sent with the request
+2026-11-16 12:10:00 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 202
+Response headers:
+    'Content-Length': '0'
+    'Date': 'Mon, 16 Nov 2026 09:09:59 GMT'
+    'Server': 'Windows-Azure-HDFS/1.0, Microsoft-HTTPAPI/2.0'
+    'Access-Control-Allow-Headers': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Expose-Headers': 'REDACTED'
+    'x-ms-request-server-encrypted': 'REDACTED'
+    'x-ms-request-id': '14b8d004-401f-0066-59aa-7518d3000000'
+    'x-ms-version': 'REDACTED'
+    'x-ms-client-request-id': '7ee23417-e19d-11f1-8f71-cb3caa0bf18d'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-root-activity-id': 'REDACTED'
+2026-11-16 12:10:00 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://onelake.dfs.fabric.microsoft.com/disc_dev_workspace/disc_dev_lakehouse.Lakehouse/Files/supply_data/raw/kenya/historical_backfill/ke_consumption_combined.parquet?action=REDACTED&position=REDACTED&close=REDACTED'
+Request method: 'PATCH'
+Request headers:
+    'If-Match': '"0x8DF43C162EB2A94"'
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/json'
+    'User-Agent': 'azsdk-python-storage-dfs/12.26.1 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': '801ab53e-e19d-11f1-8ead-cb3caa0bf18d'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-11-16 12:10:00 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 200
+Response headers:
+    'Content-Length': '0'
+    'Date': 'Mon, 16 Nov 2026 09:10:00 GMT'
+    'Server': 'Windows-Azure-HDFS/1.0, Microsoft-HTTPAPI/2.0'
+    'Access-Control-Allow-Headers': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Expose-Headers': 'REDACTED'
+    'ETag': '"0x8DF43C1645394A4"'
+    'Last-Modified': 'Mon, 16 Nov 2026 09:10:00 GMT'
+    'x-ms-request-server-encrypted': 'REDACTED'
+    'x-ms-request-id': '14b8d020-401f-0066-72aa-7518d3000000'
+    'x-ms-version': 'REDACTED'
+    'x-ms-client-request-id': '801ab53e-e19d-11f1-8ead-cb3caa0bf18d'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-root-activity-id': 'REDACTED'
+2026-11-16 12:10:00 INFO     __main__: Uploaded Files/supply_data/raw/kenya/historical_backfill/ke_consumption_combined.parquet
+2026-11-16 12:10:00 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://onelake.dfs.fabric.microsoft.com/disc_dev_workspace/disc_dev_lakehouse.Lakehouse/Files/supply_data/raw/kenya/historical_backfill_202401?resource=REDACTED'
+Request method: 'PUT'
+Request headers:
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/json'
+    'User-Agent': 'azsdk-python-storage-dfs/12.26.1 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': '8058ed76-e19d-11f1-992b-cb3caa0bf18d'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-11-16 12:10:00 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 201
+Response headers:
+    'Content-Length': '0'
+    'Date': 'Mon, 16 Nov 2026 09:10:00 GMT'
+    'Server': 'Windows-Azure-HDFS/1.0, Microsoft-HTTPAPI/2.0'
+    'Access-Control-Allow-Headers': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Expose-Headers': 'REDACTED'
+    'ETag': '"0x8DF43C16489D698"'
+    'Last-Modified': 'Mon, 16 Nov 2026 09:10:00 GMT'
+    'x-ms-request-server-encrypted': 'REDACTED'
+    'x-ms-request-id': '14b8d026-401f-0066-78aa-7518d3000000'
+    'x-ms-version': 'REDACTED'
+    'x-ms-client-request-id': '8058ed76-e19d-11f1-992b-cb3caa0bf18d'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-root-activity-id': 'REDACTED'
+2026-11-16 12:10:00 INFO     __main__: Uploading ke_consumption_pivot2_combined.parquet (3,250,725 bytes) to Files/supply_data/raw/kenya/historical_backfill_202401
+2026-11-16 12:10:00 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://onelake.dfs.fabric.microsoft.com/disc_dev_workspace/disc_dev_lakehouse.Lakehouse/Files/supply_data/raw/kenya/historical_backfill_202401/ke_consumption_pivot2_combined.parquet?resource=REDACTED'
+Request method: 'PUT'
+Request headers:
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/json'
+    'User-Agent': 'azsdk-python-storage-dfs/12.26.1 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': '808b2132-e19d-11f1-a2cf-cb3caa0bf18d'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-11-16 12:10:01 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 201
+Response headers:
+    'Content-Length': '0'
+    'Date': 'Mon, 16 Nov 2026 09:10:00 GMT'
+    'Server': 'Windows-Azure-HDFS/1.0, Microsoft-HTTPAPI/2.0'
+    'Access-Control-Allow-Headers': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Expose-Headers': 'REDACTED'
+    'ETag': '"0x8DF43C164C0BB14"'
+    'Last-Modified': 'Mon, 16 Nov 2026 09:10:00 GMT'
+    'x-ms-request-server-encrypted': 'REDACTED'
+    'x-ms-request-id': '14b8d02b-401f-0066-7caa-7518d3000000'
+    'x-ms-version': 'REDACTED'
+    'x-ms-client-request-id': '808b2132-e19d-11f1-a2cf-cb3caa0bf18d'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-root-activity-id': 'REDACTED'
+2026-11-16 12:10:01 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://onelake.dfs.fabric.microsoft.com/disc_dev_workspace/disc_dev_lakehouse.Lakehouse/Files/supply_data/raw/kenya/historical_backfill_202401/ke_consumption_pivot2_combined.parquet?action=REDACTED&position=REDACTED'
+Request method: 'PATCH'
+Request headers:
+    'Content-Length': '3250725'
+    'x-ms-version': 'REDACTED'
+    'Content-Type': 'application/json'
+    'Accept': 'application/json'
+    'User-Agent': 'azsdk-python-storage-dfs/12.26.1 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': '80c66abb-e19d-11f1-b0d1-cb3caa0bf18d'
+    'Authorization': 'REDACTED'
+A body is sent with the request
+2026-11-16 12:10:02 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 202
+Response headers:
+    'Content-Length': '0'
+    'Date': 'Mon, 16 Nov 2026 09:10:02 GMT'
+    'Server': 'Windows-Azure-HDFS/1.0, Microsoft-HTTPAPI/2.0'
+    'Access-Control-Allow-Headers': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Expose-Headers': 'REDACTED'
+    'x-ms-request-server-encrypted': 'REDACTED'
+    'x-ms-request-id': '14b8d034-401f-0066-04aa-7518d3000000'
+    'x-ms-version': 'REDACTED'
+    'x-ms-client-request-id': '80c66abb-e19d-11f1-b0d1-cb3caa0bf18d'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-root-activity-id': 'REDACTED'
+2026-11-16 12:10:02 INFO     azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://onelake.dfs.fabric.microsoft.com/disc_dev_workspace/disc_dev_lakehouse.Lakehouse/Files/supply_data/raw/kenya/historical_backfill_202401/ke_consumption_pivot2_combined.parquet?action=REDACTED&position=REDACTED&close=REDACTED'
+Request method: 'PATCH'
+Request headers:
+    'If-Match': '"0x8DF43C164C0BB14"'
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/json'
+    'User-Agent': 'azsdk-python-storage-dfs/12.26.1 Python/3.13.15 (Windows-11-10.0.26200-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': '81a083f3-e19d-11f1-9629-cb3caa0bf18d'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-11-16 12:10:02 INFO     azure.core.pipeline.policies.http_logging_policy: Response status: 200
+Response headers:
+    'Content-Length': '0'
+    'Date': 'Mon, 16 Nov 2026 09:10:02 GMT'
+    'Server': 'Windows-Azure-HDFS/1.0, Microsoft-HTTPAPI/2.0'
+    'Access-Control-Allow-Headers': 'REDACTED'
+    'Access-Control-Allow-Methods': 'REDACTED'
+    'Access-Control-Allow-Origin': 'REDACTED'
+    'Access-Control-Expose-Headers': 'REDACTED'
+    'ETag': '"0x8DF43C165D6C9A0"'
+    'Last-Modified': 'Mon, 16 Nov 2026 09:10:02 GMT'
+    'x-ms-request-server-encrypted': 'REDACTED'
+    'x-ms-request-id': '14b8d06f-401f-0066-10aa-7518d3000000'
+    'x-ms-version': 'REDACTED'
+    'x-ms-client-request-id': '81a083f3-e19d-11f1-9629-cb3caa0bf18d'
+    'Strict-Transport-Security': 'REDACTED'
+    'X-Content-Type-Options': 'REDACTED'
+    'x-ms-root-activity-id': 'REDACTED'
+2026-11-16 12:10:02 INFO     __main__: Uploaded Files/supply_data/raw/kenya/historical_backfill_202401/ke_consumption_pivot2_combined.parquet

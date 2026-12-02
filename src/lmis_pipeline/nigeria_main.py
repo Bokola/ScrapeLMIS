@@ -26,6 +26,7 @@ from pathlib import Path
 import pandas as pd
 
 from .config import Config, ConfigError
+from .fabric_upload import add_upload_arguments, upload_outputs
 from .logger import enable_file_logging, get_logger
 from .nigeria_scraper import open_browser, window_index
 from .periods import bimonthly_window_label, latest_completed_bimonthly_window
@@ -280,6 +281,7 @@ def main() -> int:
         help="load every window from historical.start to historical.end instead of the latest one "
         "(also on when historical.enabled is true in the config)",
     )
+    add_upload_arguments(parser)
     args = parser.parse_args()
 
     try:
@@ -292,27 +294,31 @@ def main() -> int:
     log.info("Logging this run to %s", log_path)
 
     try:
+        extract_dir = Path(cfg.get("output.dir", "./run_data_nigeria/extracts"))
         if args.extract_only:
             paths = rebuild_extract(cfg)
             print(f"Extracted {len(paths)} file(s) to {paths[0].parent}")
-            return 0
+            return upload_outputs(cfg, paths, args.no_upload, args.force_upload)
         if args.historical or cfg.get("historical.enabled", False):
             loaded, failed, not_attempted = run_historical(cfg)
             print(f"Landed and extracted {len(loaded)} window(s)")
+            # every window is a complete file of its own, so the ones that
+            # loaded are uploaded even when others failed
+            uploaded = upload_outputs(cfg, [extract_dir / p.name for p in loaded], args.no_upload, args.force_upload)
             if failed or not_attempted:
                 print(f"Failed: {', '.join(failed) or 'none'}")
                 print(f"Not attempted: {', '.join(not_attempted) or 'none'}")
                 print("Run it again, windows that are done are skipped")
                 return 1
-            return 0
+            return uploaded
         landing_path = run(cfg)
     except (PipelineError, ScraperError, ConfigError) as e:
         log.error("Pipeline failed: %s", e)
         return 1
 
     print(f"Landed: {landing_path}")
-    print(f"Extract: {Path(cfg.get('output.dir', './run_data_nigeria/extracts')) / landing_path.name}")
-    return 0
+    print(f"Extract: {extract_dir / landing_path.name}")
+    return upload_outputs(cfg, [extract_dir / landing_path.name], args.no_upload, args.force_upload)
 
 
 if __name__ == "__main__":
