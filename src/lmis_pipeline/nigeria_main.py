@@ -4,8 +4,9 @@
     data sync -> open the Analytics page -> set that window with Prev and Next ->
     click LMIS & Service Data Export -> check it is an
     xlsx whose first sheet is the expected one -> land it untouched as
-    LMIS_NG_<year>_<m1>_to_<m2>.xlsx -> write its family planning sheet to the
-    extracts folder under the same file name
+    LMIS_NG_<year>_<m1>_to_<m2>.xlsx -> write its family planning sheet, plus
+    the extra_products rows from other sheets, to the extracts folder under
+    the same file name
 
 The data is never read into pandas or edited, the landed file is a byte for
 byte copy of what the site sent.
@@ -85,9 +86,55 @@ def window_parts(index: int) -> tuple[int, int, int]:
     return year, 2 * k + 1, 2 * k + 2
 
 
+def extra_product_rows(landing_path: Path, columns: list[str], cfg: Config) -> pd.DataFrame | None:
+    """Rows of the extra_products in the config, read from their own sheets of
+    a landed file and shaped like the family planning sheet: renamed to its
+    columns and in its column order. None if no extra products are configured.
+    A configured sheet or column that is not in the file stops the run, so a
+    change in the export is never written as a silent gap. A product code with
+    no rows is only a warning, since older windows predate some products."""
+    entries = cfg.get("extra_products") or []
+    if not entries:
+        return None
+    parts = []
+    for entry in entries:
+        name = entry.get("name", "extra product")
+        sheet = entry.get("sheet")
+        codes = [str(c).strip() for c in entry.get("product_codes") or []]
+        if not sheet or not codes:
+            raise ConfigError(f"extra_products entry {name!r} needs a sheet and product_codes")
+        try:
+            df = pd.read_excel(landing_path, sheet_name=sheet, dtype=object)
+        except (ValueError, KeyError) as e:
+            raise PipelineError(
+                f"could not read sheet {sheet!r} from {landing_path.name} for {name}: {e}"
+            ) from e
+        df = df.dropna(how="all").rename(columns=entry.get("rename") or {})
+        if "product code" not in df.columns:
+            raise PipelineError(f"sheet {sheet!r} in {landing_path.name} has no product code column")
+        rows = df[df["product code"].astype(str).str.strip().isin(codes)]
+        missing = sorted(set(codes) - set(rows["product code"].astype(str).str.strip()))
+        if missing:
+            log.warning(
+                "%s: no rows for product code(s) %s in sheet %r of %s, "
+                "fine for a window before the product was reported, otherwise check extra_products",
+                name, missing, sheet, landing_path.name,
+            )
+        dropped = [c for c in rows.columns if c not in columns]
+        empty = [c for c in columns if c not in rows.columns]
+        if dropped:
+            log.info("%s: dropping column(s) the family planning sheet does not have: %s", name, dropped)
+        if empty:
+            log.warning("%s: no %s column(s) in sheet %r, left empty", name, empty, sheet)
+        log.info("%s: adding %d row(s) from sheet %r", name, len(rows), sheet)
+        parts.append(rows.reindex(columns=columns))
+    return pd.concat(parts, ignore_index=True)
+
+
 def write_extract(landing_path: Path, file_name: str, cfg: Config) -> Path:
     """Write the family planning sheet of a landed file to the extracts folder
-    under the same file name as the landing file. Cells keep the type they have
+    under the same file name as the landing file, followed by the rows of any
+    extra_products from other sheets. Cells keep the type they have
     in the workbook, so a code stored as text keeps its leading zero and a
     number stays a number. A rerun replaces the file."""
     sheet = cfg.get("export.expected_first_sheet")
@@ -98,6 +145,9 @@ def write_extract(landing_path: Path, file_name: str, cfg: Config) -> Path:
     df = df.dropna(how="all")
     if df.empty:
         raise PipelineError(f"sheet {sheet!r} in {landing_path.name} has no rows")
+    extra = extra_product_rows(landing_path, list(df.columns), cfg)
+    if extra is not None and not extra.empty:
+        df = pd.concat([df, extra], ignore_index=True)
     out_dir = Path(cfg.get("output.dir", "./run_data_nigeria/extracts"))
     out_dir.mkdir(parents=True, exist_ok=True)
     dest = out_dir / file_name

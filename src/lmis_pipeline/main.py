@@ -111,6 +111,9 @@ PRODUCT_NAME_TO_SHORT_AND_CATEGORY = {
     "Medroxiprogesterona (Sayana Press); 104mg/0.65ml; Inj": ("DMPA-SC", "Injectables"),
     "Medroxiprogesterona acetate.; 150mg/mL; Inj": ("DMPA-IM", "Injectables"),
     "Preservativos Masculino (53mm 2mm); 53mm /2mm; Preservativo": ("Male Condom", "Male Condoms"),
+    # multiple micronutrient supplement, product 12D10Y, name taken from a
+    # real requisition report export, carried in the family planning tables for now
+    "Multivitaminas Comprimidos para Gravidas; 2%; 0,2%; Comp": ("MMS", "MMS"),
 }
 
 # Portuguese month abbreviations as they appear in "Período de análise"

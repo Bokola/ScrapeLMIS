@@ -73,6 +73,23 @@ the real selector or structure, and update `config_malawi.yaml` (or, for
 the select2 traversal logic specifically, `malawi_scraper.py`'s
 `_select2_choose()`).
 
+## Extra programs in the family planning extract
+
+`filters.extra_programs` adds products from other programs to the
+Reproductive Health extract. For now that is Multiple Micronutrient
+Supplement from the `Nutrition` program. For every period the report is
+generated a second time with that program, landed as
+`LMIS_MW_Nutrition_<period>.csv`, and the matching rows are added before the
+upsert. Only the exact names in `products` are kept, for now the two MMS
+bottles, (90) for pregnant women (`DN043360`) and (180) for pregnant and
+breastfeeding women (`DN043340`), spelled as the site has it
+("Suppliment"). `Micronutrients powder` in the same report is not included.
+The Nutrition report has no Category column, so these rows get `category`
+from the config, `MMS`. `product_pattern` is only used if `products` is
+emptied. Every run logs the names it kept. If
+the Nutrition report fails, the period is still written without it and the
+log says so; a rerun fills it in. A `--program` run (HIV) skips this.
+
 ## Schema
 
 There is no confirmed column schema for the "LMIS Summary by facility"

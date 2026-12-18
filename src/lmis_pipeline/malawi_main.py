@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import calendar
+import re
 import sys
 from datetime import date
 from pathlib import Path
@@ -70,7 +71,9 @@ def _format_period_date(period: str) -> str:
     return f"01/{_MONTH_ABBR_TO_NUM[month_abbr]:02d}/{year}"
 
 
-def stage_malawi_landing_csv(downloaded_path: str | Path, period_date: str, cfg: Config) -> Path:
+def stage_malawi_landing_csv(
+    downloaded_path: str | Path, period_date: str, cfg: Config, program_tag: str | None = None
+) -> Path:
     """Stage the raw downloaded report as a CSV in the landing zone, named
     LMIS_MW_<period> (period_date's slashes replaced with dashes, since "/"
     isn't valid in a filename) - e.g. period_date "01/06/2026" ->
@@ -93,7 +96,10 @@ def stage_malawi_landing_csv(downloaded_path: str | Path, period_date: str, cfg:
 
     raw = pd.read_excel(downloaded_path, sheet_name=0, header=None)
     filename_period = period_date.replace("/", "-")
-    dest = landing_dir / f"LMIS_MW_{filename_period}.csv"
+    # an extra program's report gets its program in the name, so it never
+    # replaces the family planning landing file of the same period
+    tag = f"{re.sub(r'[^A-Za-z0-9]+', '_', program_tag).strip('_')}_" if program_tag else ""
+    dest = landing_dir / f"LMIS_MW_{tag}{filename_period}.csv"
     raw.to_csv(dest, index=False, header=False)
 
     log.info("Staged raw download (as CSV) to %s", dest)
@@ -181,6 +187,34 @@ def filter_products(df: pd.DataFrame, products: list[str]) -> pd.DataFrame:
     return filtered
 
 
+def select_extra_products(df: pd.DataFrame, entry: dict) -> pd.DataFrame:
+    """Rows of one extra_programs entry: its exact products if any are listed,
+    otherwise every product whose name matches its product_pattern, with
+    Category set to its category if it has one. Logs the product names kept,
+    so an exact name can be copied into the config."""
+    name = entry.get("name", "extra product")
+    products = entry.get("products") or []
+    pattern = entry.get("product_pattern")
+    if products:
+        kept = df[df["Product"].isin(products)]
+        missing = sorted(set(products) - set(kept["Product"]))
+        if missing:
+            log.warning("%s: configured product(s) matched nothing in this download: %s", name, missing)
+    elif pattern:
+        kept = df[df["Product"].astype(str).str.contains(pattern, flags=re.IGNORECASE, regex=True, na=False)]
+    else:
+        raise PipelineError(f"extra_programs entry {name!r} needs products or a product_pattern")
+    kept = kept.copy()
+    if entry.get("category"):
+        kept["Category"] = entry["category"]
+    names = sorted(kept["Product"].astype(str).unique())
+    if names:
+        log.info("%s: keeping %d row(s) of product(s) %s", name, len(kept), names)
+    else:
+        log.warning("%s: no product matched in this download", name)
+    return kept.reset_index(drop=True)
+
+
 def run(cfg: Config) -> tuple[Path, Path]:
     """Run the pipeline once per configured period, upserting each
     period's download into the same master files. Returns (xlsx_path,
@@ -261,6 +295,28 @@ def run(cfg: Config) -> tuple[Path, Path]:
 
             df = read_malawi_report(downloaded_path, period)
             df = filter_products(df, cfg.get("filters.products", []))
+
+            for entry in cfg.get("filters.extra_programs") or []:
+                extra_program = entry.get("program")
+                if not extra_program:
+                    raise PipelineError(f"extra_programs entry {entry!r} has no program")
+                try:
+                    s.open_lmis_summary_report()
+                    extra_path = s.generate_report(
+                        program=extra_program, period=period, download_dir=download_dir
+                    )
+                except ScraperError as e:
+                    # the period still goes in without it, a rerun fills it in
+                    # since the upsert replaces rows by facility, product and period
+                    log.error(
+                        "Generating the %s report for period %s failed, %s is missing "
+                        "for this period: %s", extra_program, period, entry.get("name"), e,
+                    )
+                    continue
+                stage_malawi_landing_csv(extra_path, period_date, cfg, program_tag=extra_program)
+                extra = select_extra_products(read_malawi_report(extra_path, period), entry)
+                if not extra.empty:
+                    df = pd.concat([df, extra], ignore_index=True)
 
             if product_category_list:
                 # Master-list whitelist + Category, per explicit request -
@@ -364,6 +420,8 @@ def main() -> int:
 
     if args.program:
         cfg.data.setdefault("filters", {})["program_name"] = args.program
+        # the extra programs belong to the family planning extract only
+        cfg.data["filters"]["extra_programs"] = []
     if args.product_category_file:
         cfg.data.setdefault("filters", {})["product_category_file"] = str(args.product_category_file)
 

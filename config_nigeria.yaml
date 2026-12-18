@@ -78,6 +78,21 @@ landing:
   # m1 and m2 are the zero padded first and second month of the window
   file_template: "LMIS_NG_{year}_{m1}_to_{m2}.xlsx"
 
+# products from other sheets of the export added to the family planning extract,
+# for now. each one is read from its sheet by product code, its columns renamed
+# to the family planning ones, and its rows put after the family planning rows.
+# a column the family planning sheet does not have is dropped, a family planning
+# column it does not have is left empty. the landed file is never changed
+extra_products:
+  - name: "Multiple Micronutrient Supplementation"
+    sheet: "MNCH"
+    product_codes:
+      - "GHSC-MCH0038"
+    # the mnch sheet calls consumed dispensed, and also has closing stock and
+    # max stock qty, which the family planning sheet does not have
+    rename:
+      dispensed: "consumed"
+
 export:
   # the downloaded workbook is saved untouched, these only check what the site sent
   expected_extension: ".xlsx"

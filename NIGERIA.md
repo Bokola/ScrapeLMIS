@@ -59,9 +59,20 @@ After a file lands, its `Family Planning` sheet is written to
 `run_data_nigeria/extracts/` under **the same file name as the landing file**,
 for example `LMIS_NG_2026_07_to_08.xlsx` in both `landing/` and `extracts/`.
 
-- The landing file is the whole export, untouched. The extract has only the
+- The landing file is the whole export, untouched. The extract has the
   `Family Planning` sheet, written as it is: no added columns, no merging with
   other windows.
+- After the family planning rows come the rows of `extra_products` in the
+  config, read from their own sheets by product code. For now that is
+  Multiple Micronutrient Supplementation (`GHSC-MCH0038`) from the `MNCH`
+  sheet. Its `dispensed` column is written as `consumed`, and its
+  `closing stock` and `max stock qty` columns are dropped, since the family
+  planning sheet has neither. Its `service` stays `mnch` and its `site id`
+  keeps the `mnch/` prefix the site gives it, so filter on `product code`.
+  If a configured sheet is missing from an export, the extract fails instead
+  of being written without it. A product code with no rows is only logged as
+  a warning: older windows, like Jan-Feb 2023, have the MNCH sheet but no MMS
+  rows yet.
 - Cells keep the type they have in the workbook, so a code stored as text keeps
   its leading zero and a number stays a number.
 - A rerun of a window replaces both files. A refused export (wrong extension or

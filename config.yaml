@@ -233,6 +233,10 @@ filters:
     - "Medroxiprogesterona (Sayana Press); 104mg/0.65ml; Inj"
     - "Medroxiprogesterona acetate.; 150mg/mL; Inj"
     - "Preservativos Masculino (53mm 2mm); 53mm /2mm; Preservativo"
+    # multiple micronutrient supplement for pregnant women, product 12D10Y,
+    # under Programa Via Clássica. not a family planning product but carried
+    # in the family planning tables for now
+    - "Multivitaminas Comprimidos para Gravidas; 2%; 0,2%; Comp"
 
 # Selectors - ordered list, first match wins. Update here if the DOM changes.
 # "CONFIRMED" markers below mean you gave me this markup directly; everything

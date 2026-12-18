@@ -156,6 +156,27 @@ filters:
   # empty to keep every product the report itself returns, same as now.
   products: []
 
+  # products from other programs added to the family planning (Reproductive
+  # Health) extract, for now. for every period the report is also generated
+  # for each program below, landed as LMIS_MW_<program>_<period>.csv, and only
+  # the matching rows are added to that period's rows before the upsert.
+  # products lists exact Product names. product_pattern is a case insensitive
+  # regex used when products is empty, since the real Malawi product name has
+  # not been seen yet; every run logs the names it matched, so copy the right
+  # one into products once a run has shown it. a program run (--program) skips
+  # these, so the HIV extract is unchanged
+  extra_programs:
+    - name: "Multiple Micronutrient Supplement"
+      program: "Nutrition"
+      # exact names from a real nutrition export (balaka, nov 2026), product
+      # codes DN043360 and DN043340, spelling as the site has it
+      products:
+        - "Multiple Micronutrient Suppliment (MMS) for Pregnant Women (90)"
+        - "Multiple Micronutrient Suppliment (MMS) for Pregnant and Breastfeeding Women (180)"
+      # the nutrition report has no category column, this fills it for these rows
+      category: "MMS"
+      product_pattern: "micro.?nutrient|\\bMMS\\b"
+
   # CONFIRMED via a real diagnostics capture: each field's underlying
   # (hidden) <select> id, taken directly from its own <label for="...">.
   # The select2 widget's own rendered id is a genuinely broken, unrendered
